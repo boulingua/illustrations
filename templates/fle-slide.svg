@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Une enveloppe dépasse de la poche d’un cartable posé sur un banc.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 83C30 63 53 95 77 83L74 39Q74 34 80 34L104 33L104 28Q104 21 112 21H127Q134 21 134 27V33H161Q167 33 167 40L164 82Q163 88 157 88H84Q77 88 77 83 M110 33V29Q110 27 114 27H125Q128 27 128 29V33 M104 33H134 M75 41Q86 50 103 50 M151 50Q161 49 167 42 M89 47L88 63L95 64L97 50 M87 54L98 55L97 60L87 59Z M103 65L154 57L157 79L106 83Z M109 63L106 49L145 42L147 58 M106 49L129 57L145 42 M164 83C189 80 205 71 236 82 M60 89H186 M71 89L69 96 M172 90L174 96"/>
+<path stroke-width="1.03" d="M111 70L149 64 M150 25L154 17 M158 26L170 16M168 29L179 27 M81 66L82 81 M92 52L92 53"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

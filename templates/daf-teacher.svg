@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Eine Lupe hebt zwei Sprechblasen und ihre Gesprächspausen hervor.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 82C30 71 49 93 75 77Q80 74 84 74 M144 69C159 48 147 13 117 9C83 4 64 42 79 67C90 86 116 90 135 77 M135 77L143 83L151 75L144 69 M143 83L140 86L154 97Q159 100 164 93Q167 90 162 85L152 74L151 75 M111 16C151 16 156 73 114 77C73 80 68 19 111 16Z M94 48L97 42C78 32 105 18 119 28C130 36 115 45 102 43Z M130 66L124 61C98 63 103 47 121 46C143 44 145 58 131 61Z M164 90C193 94 207 65 236 82"/>
+<path stroke-width="1.03" d="M98 33H114M104 37H111 M115 52H129M119 56H125 M73 22L65 14M70 31L56 28M82 13L78 6 M148 84L154 79"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

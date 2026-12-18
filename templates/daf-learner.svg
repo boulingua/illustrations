@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Zwei freie Stühle und ein Namensschild unter zwei Sprechblasen.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 82C27 70 46 85 66 83L67 69L63 47Q63 43 68 43L78 44Q83 44 83 48L85 66L96 66Q101 66 101 71H67 M72 71L78 88M97 72L94 90 M141 71H174L177 46Q177 43 171 43H162Q157 43 157 47L156 66H146Q141 66 141 71 M145 71L148 90M169 72L165 89 M174 71L177 84C199 91 215 72 236 82 M90 54H151V59H90Z M118 59L117 86L106 90V93H135V90L123 86L122 59 M104 54L109 45H126L131 54 M85 37Q87 34 87 30C61 17 95 2 113 12C132 22 107 35 94 31Z M146 41L140 36C109 37 121 16 145 17C167 17 170 34 147 36Z"/>
+<path stroke-width="1.03" d="M126 45L122 54M67 52L68 62 M172 50L170 62 M98 6L96 2M118 9L122 5 M67 66H85 M156 66H174"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

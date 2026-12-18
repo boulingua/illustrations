@@ -61,6 +61,27 @@ def verify():
         assert u["worksheet"].startswith(f"https://boulingua.github.io/{repo}/materials/worksheets/")
         assert u["worksheet"].endswith(".pdf") and "teacher" not in u["worksheet"]
     print(f"{len(pictures)} licensed plates, {len(units)} worksheets")
+    templates = read("templates.json")
+    keys = {c + "-" + r for c in ("efl", "daf", "fle") for r in ("learner", "teacher", "slide")}
+    assert len(templates) == 9 and {t["key"] for t in templates} == keys
+    assert {t["path"] for t in templates} == {p.relative_to(ROOT).as_posix() for p in (ROOT / "templates").iterdir()}
+    assert len({d["sha256"] for d in pictures + templates}) == 263
+    for t in templates:
+        assert t["path"] == f'templates/{t["key"]}.svg'
+        data = (ROOT / t["path"]).read_bytes()
+        assert hashlib.sha256(data).hexdigest() == t["sha256"]
+        assert b"<!" not in data and b"<?" not in data and b"href" not in data
+        root = ET.fromstring(data)
+        assert root.tag == SVG + "svg" and root.get("viewBox") == "0 0 240 120"
+        assert root.findtext(SVG + "title") == t["alt"]
+        assert root.findtext(SVG + "metadata/" + CC + "license") == t["license"] == LICENCE
+        assert root[-1].tag == SVG + "text" and root[-1].text == t["credit"] == CREDIT
+        assert root[-1].attrib == {"id": "credit", "x": "120", "y": "115", "text-anchor": "middle",
+                                   "fill": "#252525", "font-size": "9.5", "font-family": "Arial, sans-serif"}
+        for node in root.iter():
+            assert node.tag in {SVG + tag for tag in ("svg", "title", "metadata", "rect", "path", "g", "text")} | {CC + "license"}
+            assert all(not k.lower().startswith("on") and "url" not in v.lower() for k, v in node.attrib.items())
+    print(f"{len(templates)} template drawings")
 
 
 if __name__ == "__main__":

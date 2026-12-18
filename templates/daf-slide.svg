@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Eine Person öffnet die Tür, winkt und lädt in den Kursraum ein.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 81C33 60 59 101 88 81L88 14H146V85 M94 84V20H138 M143 16L177 7L177 94L145 85 M166 53Q170 48 172 53Q173 58 167 57L160 56 M100 86L103 68Q103 62 110 60L112 55Q106 53 106 47Q99 41 104 35Q102 27 113 28Q119 22 125 30Q133 30 130 38Q127 41 125 41Q125 52 119 55L121 60Q125 60 130 54L135 45L132 38Q131 34 134 36L136 38L136 33Q140 29 141 36L141 44L135 64Q132 70 125 72L126 86 M86 86H148 M177 83C194 79 205 70 236 82"/>
+<path stroke-width="1.03" d="M106 47Q105 41 109 40Q114 41 116 34Q118 40 125 41 M110 60Q115 67 121 60 M109 72L108 84M131 26L129 22M135 25V20M156 21L168 17V40L156 41Z M97 92H135 M114 97H144"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

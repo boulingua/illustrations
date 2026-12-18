@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Headphones rest over a book with a ribbon bookmark.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 82 C30 63 54 94 79 82 Q83 80 87 80 L94 80 M94 80Q94 87 101 87H148L154 81V63 M154 44V32L103 32Q94 32 94 40V48 M101 33V75Q94 75 94 81 M101 75H147 M148 32V58 M148 69V75L154 69 M116 33V54L122 49L128 54V33 M83 50C79 -6 157 -10 161 48 M88 48 C85 1 152 -1 156 47 M82 50Q74 53 80 64Q82 68 87 67 M162 50Q171 52 166 62Q164 66 159 66 M89 47Q84 47 84 51L88 67Q89 71 94 69L97 67Q99 65 96 53Q94 44 89 47 M154 46Q151 46 149 53L146 64Q145 68 152 69Q157 70 158 65L162 51Q162 46 154 46 M152 83C177 95 194 64 236 84"/>
+<path stroke-width="1.03" d="M103 79H142M105 83H132 M70 59L62 60M72 50L60 46M75 41L70 36M175 49L185 44M176 57H183M173 65L185 69"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

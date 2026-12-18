@@ -1,0 +1,83 @@
+[
+  {
+    "key": "efl-learner",
+    "path": "templates/efl-learner.svg",
+    "sha256": "48b1585277a1cf6dd169879f9ff72e6e47d23417527f59c734f1f6b0279c515e",
+    "title": "Ein Buch zum Anhören",
+    "alt": "Headphones rest over a book with a ribbon bookmark.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "efl-teacher",
+    "path": "templates/efl-teacher.svg",
+    "sha256": "7304311b023b7503370a2263a5d5d831c1e4aa88c1c58fabf34502a2f72481e2",
+    "title": "Eine Geschichte vorlesen",
+    "alt": "A speaking trumpet rises from the pages of an open book.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "efl-slide",
+    "path": "templates/efl-slide.svg",
+    "sha256": "88656bd5bab7e938f00d3c16e9e69f9faeb2736ccee8a98e15ad4daea7b3a39f",
+    "title": "Den Treffpunkt finden",
+    "alt": "Two pointing signs stand above a pair of footprints at a fork in the path.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "daf-learner",
+    "path": "templates/daf-learner.svg",
+    "sha256": "03a781d472df19126d8444ba24f3fe4088c48a9ab3ef16a7f938d7eeb055eb99",
+    "title": "Noch ein Platz am Tisch",
+    "alt": "Zwei freie Stühle und ein Namensschild unter zwei Sprechblasen.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "daf-teacher",
+    "path": "templates/daf-teacher.svg",
+    "sha256": "fb9891e5feabbe886144c666c755db66be1ff70e6c275d3d21f91daf90d664d6",
+    "title": "Im Gespräch genau hinhören",
+    "alt": "Eine Lupe hebt zwei Sprechblasen und ihre Gesprächspausen hervor.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "daf-slide",
+    "path": "templates/daf-slide.svg",
+    "sha256": "3d7ad897d39cadf1c0e536b0d2e5bac2e9ffb36f20a045a428532600c458fde8",
+    "title": "Willkommen im Kurs",
+    "alt": "Eine Person öffnet die Tür, winkt und lädt in den Kursraum ein.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "fle-learner",
+    "path": "templates/fle-learner.svg",
+    "sha256": "0d0568795fc96757a1fac1bef3386fe710b635f9ab7adffeadd5bc20c8e98632",
+    "title": "Eine Birne als Modell",
+    "alt": "Une poire posée devant un chevalet se retrouve sur le dessin.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "fle-teacher",
+    "path": "templates/fle-teacher.svg",
+    "sha256": "7f98117fd44a1355cf169bf7b03607f47eee7b0eb5792be437fd3db843a8e582",
+    "title": "Farben auf der Palette",
+    "alt": "Une palette de peinture avec un trou pour le pouce et un pinceau plat.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "fle-slide",
+    "path": "templates/fle-slide.svg",
+    "sha256": "23fadfbe818ca8a2d02aa91272d9cf5e91cd53832514161a5301bf283d283735",
+    "title": "Nachricht in der Schultasche",
+    "alt": "Une enveloppe dépasse de la poche d’un cartable posé sur un banc.",
+    "credit": "S. Le Boulanger · Boulingua · CC BY-SA 4.0",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+]

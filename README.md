@@ -1,6 +1,6 @@
 # Boulingua · Zeichnungen für den Sprachunterricht
 
-**254 Motive für 396 Lernblätter** in Deutsch, Englisch und Französisch. Die Bildtitel stehen in allen drei Sprachen zur Verfügung. Derselbe Gegenstand kann in mehreren Kursen als Gesprächsanlass dienen.
+**254 Kursmotive und neun zusätzliche Vorlagenmotive** für den Unterricht in Deutsch, Englisch und Französisch. Für die 254 Kursmotive liegen Bildtitel in allen drei Sprachen vor. Derselbe Gegenstand kann in mehreren Kursen als Gesprächsanlass dienen.
 
 | [Begrüßung](plates/001.svg) | [Ankunft in Basel](plates/135.svg) | [Windräder](plates/215.svg) |
 |:---:|:---:|:---:|
@@ -8,9 +8,19 @@
 
 ## Finden und verwenden
 
-- [Alle Motive ansehen](GALERIE.md) oder [die Sammlung herunterladen](https://github.com/boulingua/illustrations/archive/refs/tags/v1.0.0.zip). Die SVG-Dateien lassen sich im Browser öffnen und ohne Qualitätsverlust vergrößern.
+- [Alle Motive ansehen](GALERIE.md) oder [die Sammlung herunterladen](https://github.com/boulingua/illustrations/archive/refs/tags/v1.1.0.zip). Die SVG-Dateien lassen sich im Browser öffnen und ohne Qualitätsverlust vergrößern.
 - [boulinguaR](https://github.com/boulingua/boulinguaR) zeigt die Zeichnungen in den digitalen Lernblättern. Bearbeite die Aufgaben mit den Kursen für [Deutsch](https://boulingua.github.io/daf/), [Englisch](https://boulingua.github.io/efl/) und [Französisch](https://boulingua.github.io/fle/).
 - [Bildverzeichnis](plates.json) mit Nummern, Titeln, Dateipfaden und SHA-256-Prüfsummen. [Lernblattverzeichnis](worksheets.json) mit der passenden Bildnummer, dem Alternativtext, dem öffentlichen Quellstand und dem Link zum PDF. Die Prüfsumme dort gehört zum PDF des angegebenen Stands.
+
+## Neun Motive für Vorlagen
+
+Die zweite Serie gehört zu den Unterrichtsmustern für drei A1-Situationen. Die neun Motive wurden direkt als Vektorpfade ohne Bildvorlagen gezeichnet. Die [Dateiliste](templates.json) enthält Bildbeschreibungen, Prüfsummen und Lizenzangaben. Diese Zeichnungen haben eigene Namen und ändern die Zuordnung der 396 Lernblätter nicht.
+
+| | The new club · EFL | Unser neuer Kurs · DaF | Le club de dessin · FLE |
+|---|---|---|---|
+| Lernblatt | ![Ein Buch zum Anhören](templates/efl-learner.svg) | ![Noch ein Platz am Tisch](templates/daf-learner.svg) | ![Eine Birne als Modell](templates/fle-learner.svg) |
+| Lehrkraft | ![Eine Geschichte vorlesen](templates/efl-teacher.svg) | ![Im Gespräch genau hinhören](templates/daf-teacher.svg) | ![Farben auf der Palette](templates/fle-teacher.svg) |
+| Folie | ![Den Treffpunkt finden](templates/efl-slide.svg) | ![Willkommen im Kurs](templates/daf-slide.svg) | ![Nachricht in der Schultasche](templates/fle-slide.svg) |
 
 ## Weitergabe
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Une poire posée devant un chevalet se retrouve sur le dessin.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 82C24 71 46 91 69 79C56 70 70 60 71 53Q72 44 79 44Q86 44 88 54C90 62 103 74 88 80Q80 83 69 79 M79 44Q78 38 84 33 M80 40Q67 42 65 33Q75 32 80 40 M61 83H100 M106 24L158 21L165 74L101 77Z M98 78L169 75L170 80L98 83Z M112 83L107 95H114L120 82 M154 81L159 94H166L160 80 M128 22V12Q131 9 135 12L136 22 M129 83V90H136V82 M165 91C188 94 212 66 236 81"/>
+<path stroke-width="1.03" d="M127 65C112 60 125 49 125 43C126 34 135 34 138 43C139 49 152 62 137 65Q131 67 127 65 M132 37L135 31M132 36Q124 37 122 31Q129 30 132 36 M116 69L149 68 M71 72Q69 68 73 64 M90 43L94 39M94 49L99 47"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

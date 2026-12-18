@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 240 120" role="img" aria-labelledby="subject credit">
+<title id="subject">Une palette de peinture avec un trou pour le pouce et un pinceau plat.</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="240" height="120" fill="#fff"/>
+<g stroke="#111" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M4 83C28 61 57 96 87 83C48 58 85 20 123 24C152 27 169 39 166 53 M159 68Q155 71 145 68C137 65 131 72 139 80C149 95 107 96 87 83 M114 75C115 69 130 68 129 77C128 87 111 85 114 75Z M82 61Q80 54 88 53Q99 54 96 61Q92 68 82 61Z M96 41Q98 33 108 37Q114 44 105 46Q97 48 96 41Z M120 37Q125 30 133 38Q137 46 127 46Q118 45 120 37Z M154 77L173 42L184 48L161 81L154 83Z M173 42L178 31L190 37L184 48 M178 31L185 12L201 17L190 37 M161 81C183 91 209 70 236 81"/>
+<path stroke-width="1.03" d="M182 32L190 18 M186 33L195 19 M176 38L185 43 M152 55Q151 47 144 47Q136 47 137 54Q138 62 146 61Q152 60 152 55 M90 77Q98 80 105 79 M68 31L62 25 M76 26L73 18"/>
+</g>
+<text id="credit" x="120" y="115" text-anchor="middle" fill="#252525" font-size="9.5" font-family="Arial, sans-serif">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>
