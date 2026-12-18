@@ -8,13 +8,13 @@
 
 ## Finden und verwenden
 
-- [Alle Motive ansehen](GALERIE.md) oder [die Sammlung herunterladen](https://github.com/boulingua/illustrations/archive/refs/tags/v1.1.0.zip). Die SVG-Dateien lassen sich im Browser öffnen und ohne Qualitätsverlust vergrößern.
-- [boulinguaR](https://github.com/boulingua/boulinguaR) zeigt die Zeichnungen in den digitalen Lernblättern. Bearbeite die Aufgaben mit den Kursen für [Deutsch](https://boulingua.github.io/daf/), [Englisch](https://boulingua.github.io/efl/) und [Französisch](https://boulingua.github.io/fle/).
+- [Alle Motive ansehen](GALERIE.md) oder [die Sammlung herunterladen](https://github.com/boulingua/illustrations/archive/refs/tags/v1.2.0.zip). Die SVG-Dateien lassen sich im Browser öffnen und ohne Qualitätsverlust vergrößern.
+- [Boulingua Lab](https://github.com/boulingua/boulinguaLab) zeigt die Zeichnungen in den digitalen Lernblättern. Bearbeite die Aufgaben mit den Kursen für [Deutsch](https://boulingua.github.io/daf/), [Englisch](https://boulingua.github.io/efl/) und [Französisch](https://boulingua.github.io/fle/).
 - [Bildverzeichnis](plates.json) mit Nummern, Titeln, Dateipfaden und SHA-256-Prüfsummen. [Lernblattverzeichnis](worksheets.json) mit der passenden Bildnummer, dem Alternativtext, dem öffentlichen Quellstand und dem Link zum PDF. Die Prüfsumme dort gehört zum PDF des angegebenen Stands.
 
 ## Neun Motive für Vorlagen
 
-Die zweite Serie gehört zu den Unterrichtsmustern für drei A1-Situationen. Die neun Motive wurden direkt als Vektorpfade ohne Bildvorlagen gezeichnet. Die [Dateiliste](templates.json) enthält Bildbeschreibungen, Prüfsummen und Lizenzangaben. Diese Zeichnungen haben eigene Namen und ändern die Zuordnung der 396 Lernblätter nicht.
+Die zweite Serie gehört zu den Unterrichtsmustern für drei A1-Situationen. Die neun Motive wurden direkt als Vektorpfade ohne Bildvorlagen gezeichnet. Die [Dateiliste](templates.json) enthält Bildbeschreibungen, Prüfsummen und Lizenzangaben. Diese Zeichnungen haben eigene Namen und ändern die Zuordnung der 720 Lernblätter nicht.
 
 | | The new club · EFL | Unser neuer Kurs · DaF | Le club de dessin · FLE |
 |---|---|---|---|
@@ -34,4 +34,6 @@ Beispiel für einen Bildnachweis mit Änderung
 
 ## Prüfung der Ausgabe
 
-Die Konturen der 254 Unterrichtsmotive wurden einzeln mit ihren Entstehungsunterlagen abgeglichen. Der Abgleich mit den 396 Lernblättern prüfte die tatsächlich eingebetteten Bilddaten. Eine Sichtprüfung verglich Motiv, Körperhaltung, Gegenstände und Bildaufbau mit den bekannten Vorlagen. Sie kann eine Ähnlichkeit mit unbekannten Werken nicht ausschließen. Die SVG-Ausgabe ergänzt die Zeichnungen um eine Lizenzzeile. Für die Dateien und Zuordnungen lässt sich die technische Prüfung mit `python3 verify.py` wiederholen.
+Die aktuelle Ausgabe ordnet den je 240 Lernblättern für Deutsch, Englisch und Französisch eine Zeichnung zu. Das Verzeichnis dokumentiert den PDF-Prüfwert und die genaue Kursversion für alle 720 Einheiten.
+
+Die Konturen der 254 Unterrichtsmotive wurden einzeln mit ihren Entstehungsunterlagen abgeglichen. Der Abgleich mit den 396 ursprünglichen Lernblättern prüfte die tatsächlich eingebetteten Bilddaten. Eine Sichtprüfung verglich Motiv, Körperhaltung, Gegenstände und Bildaufbau mit den bekannten Vorlagen. Sie kann eine Ähnlichkeit mit unbekannten Werken nicht ausschließen. Die SVG-Ausgabe ergänzt die Zeichnungen um eine Lizenzzeile. Für die Dateien und Zuordnungen lässt sich die technische Prüfung mit `python3 verify.py` wiederholen.

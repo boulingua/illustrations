@@ -50,7 +50,9 @@ def verify():
     for d in pictures:
         check(d)
     units = read("worksheets.json")
-    assert len(units) == len({u["source"] for u in units}) == len({u["worksheet"] for u in units}) == 396
+    assert len(units) == len({u["source"] for u in units}) == len({u["worksheet"] for u in units}) == 720
+    for code in ("daf", "efl", "fle"):
+        assert sum(u["worksheet"].startswith(f"https://boulingua.github.io/{code}/") for u in units) == 240
     assert {u["id"] for u in units} == set(by_id)
     for u in units:
         repo = re.fullmatch(r"https://github\.com/boulingua/(daf|efl|fle)/blob/[a-f0-9]{40}/content/.+/index.md",
