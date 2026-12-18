@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Auf der Karte die Herkunft zeigen</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 76 C-20 53 -23 92 3 81 M96 81 C122 94 122 52 148 70"/></g><g stroke-width="0.93"><path d="M16 49Q4 50 3 81M25 49Q36 53 35 64M12 59Q12 84 29 76L55 59L63 51Q64 47 60 49L55 52L48 54L26 67L24 58M43 54L43 26L66 20L91 26L96 81L69 73L45 79L45 66M66 20L69 73M77 50Q57 28 77 25Q96 29 77 50"/><g transform="translate(8 17) scale(1 1)"><g stroke-width="0.93"><path d="M8 32Q12 26 7 22C-4 9 10 0 15 3Q22 6 29 1Q30 7 25 9C24 13 25 16 28 18Q29 19 25 20C24 24 24 27 19 26Q15 25 17 32Q13 34 8 32M25 9Q14 8 14 16C8 10 8 20 12 20"/></g></g><ellipse cx="77" cy="35" rx="4" ry="4"/></g><g stroke-width="0.68"><path d="M49 34L55 30L62 39L52 47Z"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

@@ -1,0 +1,2542 @@
+[
+  {
+    "id": "001",
+    "path": "plates/001.svg",
+    "sha256": "0f99e14cf8ee5ecb06fb941f4f505284c66881fdce125722105d54c333e095a0",
+    "title": {
+      "de": "Winken zur Begrüßung",
+      "en": "A wave hello",
+      "fr": "Un signe de la main"
+    }
+  },
+  {
+    "id": "002",
+    "path": "plates/002.svg",
+    "sha256": "42a2e079935b99c43420613b6715b63e7bd9a604a177fb02b4170a09ece60ee3",
+    "title": {
+      "de": "Familienfoto",
+      "en": "A family portrait",
+      "fr": "Photo de famille"
+    }
+  },
+  {
+    "id": "003",
+    "path": "plates/003.svg",
+    "sha256": "bee83365b90aae97694f22d2d39c9b57e5adbbb36da699cf9c3bce1041a2f987",
+    "title": {
+      "de": "Bett am Fenster",
+      "en": "Bed by the window",
+      "fr": "Lit près de la fenêtre"
+    }
+  },
+  {
+    "id": "004",
+    "path": "plates/004.svg",
+    "sha256": "c488a5170cf5feba43456cd3f9ed179c962787ea051b3eda249715e83ab5b4da",
+    "title": {
+      "de": "Am Schultisch",
+      "en": "At the school desk",
+      "fr": "À la table de classe"
+    }
+  },
+  {
+    "id": "005",
+    "path": "plates/005.svg",
+    "sha256": "f0dfc406273f9df3a91fb11cd3d6ad5b99826d68a3a9c896bf5d4ec832b4d610",
+    "title": {
+      "de": "Sandwich und Saft",
+      "en": "Sandwich and juice",
+      "fr": "Sandwich et jus"
+    }
+  },
+  {
+    "id": "006",
+    "path": "plates/006.svg",
+    "sha256": "e9cf78df2719e7d84ad6a150dc54253c30104a08fda08f54a378850593ff2198",
+    "title": {
+      "de": "Katze mit Wollknäuel",
+      "en": "Cat playing with yarn",
+      "fr": "Chat et pelote"
+    }
+  },
+  {
+    "id": "007",
+    "path": "plates/007.svg",
+    "sha256": "3321eede4a56c942846b15349931903db08a522210c14db625129cb1f4dd5344",
+    "title": {
+      "de": "Schirm im Regen",
+      "en": "Umbrella in the rain",
+      "fr": "Parapluie sous la pluie"
+    }
+  },
+  {
+    "id": "008",
+    "path": "plates/008.svg",
+    "sha256": "949a997e700b9f4910df74b647382cc3d696f13640c2411e5069b09100dccba4",
+    "title": {
+      "de": "Tennisschläger und Ball",
+      "en": "Tennis racket and ball",
+      "fr": "Raquette et balle"
+    }
+  },
+  {
+    "id": "009",
+    "path": "plates/009.svg",
+    "sha256": "41724152fbc3284b3b0377b4c3b1aaff5fd6f5fc1960a7ce5c1ee34dffdd303a",
+    "title": {
+      "de": "Geburtstagstorte",
+      "en": "Birthday cake",
+      "fr": "Gâteau d’anniversaire"
+    }
+  },
+  {
+    "id": "010",
+    "path": "plates/010.svg",
+    "sha256": "cd4e40a25134ca8a93c63751c3dd4e293f51cd48033fd9b86030d4290936aa7c",
+    "title": {
+      "de": "Londoner Doppeldecker",
+      "en": "London double-decker",
+      "fr": "Bus à impériale"
+    }
+  },
+  {
+    "id": "011",
+    "path": "plates/011.svg",
+    "sha256": "acad6e16542a07adaa3e6b35c8c2eef729f35914e1a9fddc7e4682849a0940c8",
+    "title": {
+      "de": "Pullover am Bügel",
+      "en": "Jumper on a hanger",
+      "fr": "Pull sur un cintre"
+    }
+  },
+  {
+    "id": "012",
+    "path": "plates/012.svg",
+    "sha256": "48071bbf2a0c8adbb320bdab1ba8b19755430f2ef460487a4e4f3832c2a6e567",
+    "title": {
+      "de": "Vorhang auf",
+      "en": "Curtain up",
+      "fr": "Lever de rideau"
+    }
+  },
+  {
+    "id": "013",
+    "path": "plates/013.svg",
+    "sha256": "90cb2c05a68e0f8f53c2373e5ce21bb9708a4b170e7032e194e3215b4ff9f7a5",
+    "title": {
+      "de": "Neuer Schulranzen",
+      "en": "New schoolbag",
+      "fr": "Nouveau cartable"
+    }
+  },
+  {
+    "id": "014",
+    "path": "plates/014.svg",
+    "sha256": "a885cf5d16c4779ef489a74c19a58b6f12995068dbdc7890c93b5954d5190cb1",
+    "title": {
+      "de": "Koffer am Meer",
+      "en": "Suitcase by the sea",
+      "fr": "Valise au bord de la mer"
+    }
+  },
+  {
+    "id": "015",
+    "path": "plates/015.svg",
+    "sha256": "9f27ac32d26a3bddffae22f311e8f7c6c726f3b5ef6ad52fd4b7cdf62335f5a3",
+    "title": {
+      "de": "Straße mit Häusern",
+      "en": "Street of houses",
+      "fr": "Rue bordée de maisons"
+    }
+  },
+  {
+    "id": "016",
+    "path": "plates/016.svg",
+    "sha256": "47ef484ca219988c28375fe60692b7f7962fe2d281c14e696ecf1fbd04c4f34c",
+    "title": {
+      "de": "Weltküche",
+      "en": "World on a plate",
+      "fr": "Le monde dans l’assiette"
+    }
+  },
+  {
+    "id": "017",
+    "path": "plates/017.svg",
+    "sha256": "88a07a1d872d42932bfcf65172e01af0be0e695f4f73d1363e229e7365feaeef",
+    "title": {
+      "de": "Morgens im Bad",
+      "en": "Morning routine",
+      "fr": "Le matin dans la salle de bains"
+    }
+  },
+  {
+    "id": "018",
+    "path": "plates/018.svg",
+    "sha256": "e0b37594a657a2d3d241a1478b3ccf54596ced6e1b7a4ec6459962d2af3716b1",
+    "title": {
+      "de": "Freunde und Gefühle",
+      "en": "Friends and feelings",
+      "fr": "Amis et sentiments"
+    }
+  },
+  {
+    "id": "019",
+    "path": "plates/019.svg",
+    "sha256": "8a0c9ae902f6862014e3dd61ef2e0ac5ce3b88fe2e5fad7a69c9e72670a0b804",
+    "title": {
+      "de": "Zelt in den Bergen",
+      "en": "Tent in the mountains",
+      "fr": "Tente à la montagne"
+    }
+  },
+  {
+    "id": "020",
+    "path": "plates/020.svg",
+    "sha256": "8d6371835b65736b15d73d55e193d04bc3852f30b14510a0d1249c6539be624d",
+    "title": {
+      "de": "Globus auf Schulbüchern",
+      "en": "Globe on schoolbooks",
+      "fr": "Globe sur les manuels"
+    }
+  },
+  {
+    "id": "021",
+    "path": "plates/021.svg",
+    "sha256": "1342e48ea49bf68a4ade91f3a125677663958beae38418a512c79aec5f46c4a6",
+    "title": {
+      "de": "Herz und Gesundheit",
+      "en": "Listening to the heart",
+      "fr": "Écouter le cœur"
+    }
+  },
+  {
+    "id": "022",
+    "path": "plates/022.svg",
+    "sha256": "431d08a7283a37acbfb7b5a1b56d9816ef1feaf7ad67cc25b381f0c28da7c715",
+    "title": {
+      "de": "Zug am Bahnsteig",
+      "en": "Train at the platform",
+      "fr": "Train à quai"
+    }
+  },
+  {
+    "id": "023",
+    "path": "plates/023.svg",
+    "sha256": "9ffb3f08cdb863001d4bc26edad34bd26137073c65eeaf0f2647e4fecb19f509",
+    "title": {
+      "de": "Schatzkarte des Kapitäns",
+      "en": "The captain’s treasure map",
+      "fr": "Carte au trésor du capitaine"
+    }
+  },
+  {
+    "id": "024",
+    "path": "plates/024.svg",
+    "sha256": "e241a4a4fe24376e9a07d347799f611183c91ffc126537b96e5be9df46d6025b",
+    "title": {
+      "de": "Bühne beim Schulfest",
+      "en": "Festival stage",
+      "fr": "Scène de la fête scolaire"
+    }
+  },
+  {
+    "id": "025",
+    "path": "plates/025.svg",
+    "sha256": "edf70002e1994859a1db2468d6bddb3602312feb1f5447a152c6fda64bbb309e",
+    "title": {
+      "de": "Zurück im Klassenzimmer",
+      "en": "Back in class",
+      "fr": "Retour en classe"
+    }
+  },
+  {
+    "id": "026",
+    "path": "plates/026.svg",
+    "sha256": "62ebd8904125027bc8cc2e9617582c3e8ec6ae98521fb18a6dd37702ae7774a2",
+    "title": {
+      "de": "Größer werden",
+      "en": "Growing taller",
+      "fr": "Grandir"
+    }
+  },
+  {
+    "id": "027",
+    "path": "plates/027.svg",
+    "sha256": "b50e457032f38ee87eafe247cd1b9ebcce50dd36ca855fd962a019d169587283",
+    "title": {
+      "de": "Kopfhörer und Smartphone",
+      "en": "Headphones and phone",
+      "fr": "Casque et téléphone"
+    }
+  },
+  {
+    "id": "028",
+    "path": "plates/028.svg",
+    "sha256": "5f4b1c73bebf5369f34a8220b337521e3560065adc323ba115eab739820874ca",
+    "title": {
+      "de": "Burg im schottischen Hochland",
+      "en": "Castle in the Highlands",
+      "fr": "Château des Highlands"
+    }
+  },
+  {
+    "id": "029",
+    "path": "plates/029.svg",
+    "sha256": "6ee39c87fa02132956a9b3e7ff2d8eaa18e1dccf169ac097b2726a25017147be",
+    "title": {
+      "de": "Freiheitsstatue und Skyline",
+      "en": "Liberty and the skyline",
+      "fr": "Statue de la Liberté et ville"
+    }
+  },
+  {
+    "id": "030",
+    "path": "plates/030.svg",
+    "sha256": "2074f9dafda5ad3e8fa16ecb058b5cf3d057542f5bb0e7d178c8f706a72d6bbb",
+    "title": {
+      "de": "Suppe mit Stäbchen",
+      "en": "Noodles and chopsticks",
+      "fr": "Nouilles et baguettes"
+    }
+  },
+  {
+    "id": "031",
+    "path": "plates/031.svg",
+    "sha256": "443387217ca109250946aa7b43c10194670ed3a371849eb98ca10aec3112e072",
+    "title": {
+      "de": "Eine helfende Hand",
+      "en": "A helping hand",
+      "fr": "Un coup de main"
+    }
+  },
+  {
+    "id": "032",
+    "path": "plates/032.svg",
+    "sha256": "df26a1d13be5763c32577335cc4fd89551002725df37c7e793f317d5add48346",
+    "title": {
+      "de": "Eine E-Mail weitergeben",
+      "en": "Passing on an email",
+      "fr": "Transmettre un courriel"
+    }
+  },
+  {
+    "id": "033",
+    "path": "plates/033.svg",
+    "sha256": "ce77700e637732159616c53077541a6b1251ba7bc559e11d9b5e738fe1c60913",
+    "title": {
+      "de": "Klassenregeln besprechen",
+      "en": "Discussing class rules",
+      "fr": "Discuter du règlement"
+    }
+  },
+  {
+    "id": "034",
+    "path": "plates/034.svg",
+    "sha256": "d49e51d260ec7631ecbef2586b99ab557ee8addea592b8ae7defbb5e5871c379",
+    "title": {
+      "de": "In eine Geschichte eintauchen",
+      "en": "Lost in a story",
+      "fr": "Plongé dans une histoire"
+    }
+  },
+  {
+    "id": "035",
+    "path": "plates/035.svg",
+    "sha256": "6c8f815817afae451981a09f7d866ee2f717fad29d7d55af45533ecdc41894f3",
+    "title": {
+      "de": "Den Sommer planen",
+      "en": "Planning for summer",
+      "fr": "Préparer l’été"
+    }
+  },
+  {
+    "id": "036",
+    "path": "plates/036.svg",
+    "sha256": "3d6773181bb67bc852a6692dd95a1a4e9af951e9e6db57533517b2a45121666b",
+    "title": {
+      "de": "Klassenpodcast aufnehmen",
+      "en": "Recording a class podcast",
+      "fr": "Enregistrer un podcast"
+    }
+  },
+  {
+    "id": "037",
+    "path": "plates/037.svg",
+    "sha256": "444fece48494874daaaf1479480eefc4e489bc24227cedb4e0d42ac53bdf6029",
+    "title": {
+      "de": "Blick in den Spiegel",
+      "en": "A look in the mirror",
+      "fr": "Regard dans le miroir"
+    }
+  },
+  {
+    "id": "038",
+    "path": "plates/038.svg",
+    "sha256": "958e1caba7dc794228557338f224216929c94e5cc40e97f3d02ab233f4a5ecb2",
+    "title": {
+      "de": "Neues Klassenzimmer im Ausland",
+      "en": "A classroom abroad",
+      "fr": "Une classe à l’étranger"
+    }
+  },
+  {
+    "id": "039",
+    "path": "plates/039.svg",
+    "sha256": "c0adc3be9cab075213737a6979b0cb10c3abc7ed2beb4feaaa948b70fff0ec8f",
+    "title": {
+      "de": "Gleiches Gewicht",
+      "en": "In balance",
+      "fr": "En équilibre"
+    }
+  },
+  {
+    "id": "040",
+    "path": "plates/040.svg",
+    "sha256": "feb75e90622eace6de3a35fe91c138109f7fbb86e50074af39ee30abc7017f67",
+    "title": {
+      "de": "Geschichten von Irlands Küste",
+      "en": "Stories from the Irish coast",
+      "fr": "Récits de la côte irlandaise"
+    }
+  },
+  {
+    "id": "041",
+    "path": "plates/041.svg",
+    "sha256": "74dde17b37b0fb5f5ca9873d2d9cba9f91095f585c2c03699b150da266caa293",
+    "title": {
+      "de": "Freundschaft per Video",
+      "en": "Friends on a video call",
+      "fr": "Amis en visioconférence"
+    }
+  },
+  {
+    "id": "042",
+    "path": "plates/042.svg",
+    "sha256": "b0d85087f61ff70afeca38e5065e1cbf87a5bcaf4d08eb4c0830ef012da25d38",
+    "title": {
+      "de": "Meine Meinung aufschreiben",
+      "en": "Writing my opinion",
+      "fr": "Écrire mon avis"
+    }
+  },
+  {
+    "id": "043",
+    "path": "plates/043.svg",
+    "sha256": "b24ea741f0bc5d6b719b1ae45edefb3b7df9c04c33ec05e63bc0dceb1c21c022",
+    "title": {
+      "de": "Artikel für Jugendliche vermitteln",
+      "en": "Explaining a teen magazine",
+      "fr": "Expliquer un magazine jeunesse"
+    }
+  },
+  {
+    "id": "044",
+    "path": "plates/044.svg",
+    "sha256": "9742f5001f997fff53ee11a541e076067446df09a92b1f7281bf16a1f7369129",
+    "title": {
+      "de": "Gemeinsam Musik hören",
+      "en": "Sharing music",
+      "fr": "Écouter ensemble"
+    }
+  },
+  {
+    "id": "045",
+    "path": "plates/045.svg",
+    "sha256": "12d5e78405cc32df1871de8242e655f028e8ec5ebe33989b01c50041085c7d7a",
+    "title": {
+      "de": "Vom Dorf in die Stadt",
+      "en": "From village to city",
+      "fr": "Du village à la ville"
+    }
+  },
+  {
+    "id": "046",
+    "path": "plates/046.svg",
+    "sha256": "0f3b63fb10a224c317355508c28ee70f452a14a17380d986dc89d549cf601dbc",
+    "title": {
+      "de": "Die Novelle besprechen",
+      "en": "Discussing a novella",
+      "fr": "Parler d’une nouvelle"
+    }
+  },
+  {
+    "id": "047",
+    "path": "plates/047.svg",
+    "sha256": "921079584ba304a320ba5521423106107690087dfa19f70d84289cd1d9415cb9",
+    "title": {
+      "de": "Ein kurzer Vortrag",
+      "en": "A short talk",
+      "fr": "Un court exposé"
+    }
+  },
+  {
+    "id": "048",
+    "path": "plates/048.svg",
+    "sha256": "50d60c51a4fc070e4ed9ebaf15d0606ff0af472352a86f7fe8de9c99507dfec3",
+    "title": {
+      "de": "Die Klassenzeitung",
+      "en": "The class magazine",
+      "fr": "Le journal de classe"
+    }
+  },
+  {
+    "id": "049",
+    "path": "plates/049.svg",
+    "sha256": "4cd5602cefcaeb5febb6bede859be89de47f54cceb7c1130db4fbdbd0e20202f",
+    "title": {
+      "de": "Berufe am Wegweiser",
+      "en": "Career crossroads",
+      "fr": "À la croisée des métiers"
+    }
+  },
+  {
+    "id": "050",
+    "path": "plates/050.svg",
+    "sha256": "9b82f8752e8fb10a7cc8a788ddbd3bf2b5a115e10c6133761cca84d7032dd33c",
+    "title": {
+      "de": "Sparen oder ausgeben",
+      "en": "Save or spend",
+      "fr": "Épargner ou dépenser"
+    }
+  },
+  {
+    "id": "051",
+    "path": "plates/051.svg",
+    "sha256": "c34ddf7dd1688c6407382c1872a302e78ec9381b42fd7e75d63ee2d7c668043b",
+    "title": {
+      "de": "Einen Setzling pflanzen",
+      "en": "Planting a seedling",
+      "fr": "Planter une jeune pousse"
+    }
+  },
+  {
+    "id": "052",
+    "path": "plates/052.svg",
+    "sha256": "64635450a70177294c85be16cfd8dbe3f84d8895932ad1b4d0b2994ca54f195f",
+    "title": {
+      "de": "Kanadischer See im Herbst",
+      "en": "A Canadian lake in autumn",
+      "fr": "Un lac canadien en automne"
+    }
+  },
+  {
+    "id": "053",
+    "path": "plates/053.svg",
+    "sha256": "7ec9e0bf75894f363099a8ea45887d32b3cde701a2e56ebab4306ba3821ac541",
+    "title": {
+      "de": "Nachrichten prüfen",
+      "en": "Checking the news",
+      "fr": "Vérifier les nouvelles"
+    }
+  },
+  {
+    "id": "054",
+    "path": "plates/054.svg",
+    "sha256": "8bb79d13e3a9dc60d074937b082a2679999c2e3a5e9ced2a74f13debbd15daee",
+    "title": {
+      "de": "Porträt im Interview",
+      "en": "A portrait interview",
+      "fr": "Portrait en entretien"
+    }
+  },
+  {
+    "id": "055",
+    "path": "plates/055.svg",
+    "sha256": "0459c111721086df24be9d92388b0abbd3452970994338e69e32f90dbfef31a4",
+    "title": {
+      "de": "Eine Zeitung erklären",
+      "en": "Explaining a newspaper",
+      "fr": "Expliquer un journal"
+    }
+  },
+  {
+    "id": "056",
+    "path": "plates/056.svg",
+    "sha256": "f65cfa2ed7a653651709529e757e0e7f6e3b113c76b1b28c7213c21837a03848",
+    "title": {
+      "de": "Wer kommt zu Wort",
+      "en": "Who gets to speak",
+      "fr": "Qui peut parler"
+    }
+  },
+  {
+    "id": "057",
+    "path": "plates/057.svg",
+    "sha256": "ecbb0a11a1781a698df41893a54e4a412c83b97eb24da98151942c0d27600fd4",
+    "title": {
+      "de": "Eine Geschichte nimmt Gestalt an",
+      "en": "A story comes to life",
+      "fr": "Un récit prend vie"
+    }
+  },
+  {
+    "id": "058",
+    "path": "plates/058.svg",
+    "sha256": "912056735f425f2b544a10c9b37aacd10bb522999f917b95da4f0ae0a2442ef0",
+    "title": {
+      "de": "Bewerbung verschicken",
+      "en": "Posting an application",
+      "fr": "Envoyer sa candidature"
+    }
+  },
+  {
+    "id": "059",
+    "path": "plates/059.svg",
+    "sha256": "126d3123b90262bc9b4ad7b610b6f0ccba58f4246d0b8f7671cade4573a72dce",
+    "title": {
+      "de": "Zwei Standpunkte",
+      "en": "Two points of view",
+      "fr": "Deux points de vue"
+    }
+  },
+  {
+    "id": "060",
+    "path": "plates/060.svg",
+    "sha256": "0bd1e8377030b598b15481fd24e5cdb67e781e76f2766d19c8b9181b8ace86a5",
+    "title": {
+      "de": "Jahresmappe",
+      "en": "Year portfolio",
+      "fr": "Dossier de l’année"
+    }
+  },
+  {
+    "id": "061",
+    "path": "plates/061.svg",
+    "sha256": "e5ad595f837e0a08ed1ad1991893f86bd77ddb228842f5ed7ac23d008b3cb42d",
+    "title": {
+      "de": "Ich in einer vernetzten Welt",
+      "en": "My place in the world",
+      "fr": "Ma place dans le monde"
+    }
+  },
+  {
+    "id": "062",
+    "path": "plates/062.svg",
+    "sha256": "15dfa1c1d9b6f5e17c08445a9dbd00257c729efdba207b313522530f80381eef",
+    "title": {
+      "de": "Aktentasche auf dem Weg zur Arbeit",
+      "en": "Briefcase on the way to work",
+      "fr": "En route pour le bureau"
+    }
+  },
+  {
+    "id": "063",
+    "path": "plates/063.svg",
+    "sha256": "b71ab000697cac27a30f491c9011d5167617f0d4f9e67e9d53caf9e0f11750e6",
+    "title": {
+      "de": "Zwischen Bildschirm und Smartphone",
+      "en": "Between screens",
+      "fr": "Entre deux écrans"
+    }
+  },
+  {
+    "id": "064",
+    "path": "plates/064.svg",
+    "sha256": "dc939f437e1edcaf0f5a7b3781eee8c4d7fe5301a69f244dfd8f1abb3ecab1a2",
+    "title": {
+      "de": "Eine Fähre im Südpazifik",
+      "en": "Ferry in the South Pacific",
+      "fr": "Traversée du Pacifique Sud"
+    }
+  },
+  {
+    "id": "065",
+    "path": "plates/065.svg",
+    "sha256": "f243463ebf9bb8941aa83ca362e70aa6e17498dd9e5406000b1189407d7c3d9b",
+    "title": {
+      "de": "Die Presse bei der Wahl",
+      "en": "News coverage of an election",
+      "fr": "La presse aux élections"
+    }
+  },
+  {
+    "id": "066",
+    "path": "plates/066.svg",
+    "sha256": "50e6869fe1b6f8ef3ae9863008f8fbb4f8d83889a028219011615d979b298312",
+    "title": {
+      "de": "Kurzgeschichte auf dem Tablet",
+      "en": "Short fiction on a tablet",
+      "fr": "Nouvelle sur tablette"
+    }
+  },
+  {
+    "id": "067",
+    "path": "plates/067.svg",
+    "sha256": "0e3175b5a6fff8576c85060a6374a94e70b7beba17cc3492cd118b0934a1081e",
+    "title": {
+      "de": "Eine Reportage zusammenfassen",
+      "en": "Summarising a feature",
+      "fr": "Résumer un reportage"
+    }
+  },
+  {
+    "id": "068",
+    "path": "plates/068.svg",
+    "sha256": "d7556891933c0fed23e878a17e07a279e6cc61f5df66e0b9e82d618a193ef0fe",
+    "title": {
+      "de": "Ein Experiment vorführen",
+      "en": "Demonstrating an experiment",
+      "fr": "Présenter une expérience"
+    }
+  },
+  {
+    "id": "069",
+    "path": "plates/069.svg",
+    "sha256": "2fed8afcf52cadaec8cfe40038d0d87486cfd44249df9dd06f1771569215b877",
+    "title": {
+      "de": "Jugendliche demonstrieren",
+      "en": "Young people marching",
+      "fr": "Des jeunes manifestent"
+    }
+  },
+  {
+    "id": "070",
+    "path": "plates/070.svg",
+    "sha256": "93f02de2c98b0f1197c8994593eb27a068f21de258c4ff2d4036d2777cf12fb9",
+    "title": {
+      "de": "Lesezeichen im Roman",
+      "en": "Bookmark in a short novel",
+      "fr": "Marque-page dans un roman"
+    }
+  },
+  {
+    "id": "071",
+    "path": "plates/071.svg",
+    "sha256": "a70ab6dd6f833d7e96730ed96d07c3544602ba2a904c0c1144b667abfeb2636d",
+    "title": {
+      "de": "Rede und Gegenrede",
+      "en": "Speech and rebuttal",
+      "fr": "Discours et réplique"
+    }
+  },
+  {
+    "id": "072",
+    "path": "plates/072.svg",
+    "sha256": "a5d76e07a67dec3cb2606332372f9d5325df44ffbe3249bb7f98816c86f5049e",
+    "title": {
+      "de": "Stufe für Stufe zur Oberstufe",
+      "en": "Steps to upper school",
+      "fr": "Vers le lycée"
+    }
+  },
+  {
+    "id": "073",
+    "path": "plates/073.svg",
+    "sha256": "6021a3348692fef0b180aa9d44fdac01c77c75e2bc8246ffe7d219f26f10b67f",
+    "title": {
+      "de": "Teepause in Großbritannien",
+      "en": "A British tea break",
+      "fr": "Pause thé britannique"
+    }
+  },
+  {
+    "id": "074",
+    "path": "plates/074.svg",
+    "sha256": "b7a4b9260bf896b49ebffbaba9b6443aee1a788ea4ddda3176dc821d96754464",
+    "title": {
+      "de": "Der amerikanische Traum",
+      "en": "The American Dream",
+      "fr": "Le rêve américain"
+    }
+  },
+  {
+    "id": "075",
+    "path": "plates/075.svg",
+    "sha256": "8984d31aaf9e6a56e39286b063e6b5b1a0f391e5d309508290e58cf97d2bde2c",
+    "title": {
+      "de": "Neue Stimmen auf alten Karten",
+      "en": "New voices on old maps",
+      "fr": "Des voix sur les cartes anciennes"
+    }
+  },
+  {
+    "id": "076",
+    "path": "plates/076.svg",
+    "sha256": "2b66ebe7002dfe2aa650a888db9647ed7d16a5d2f36d17ca15b6cdd79b1ba0bd",
+    "title": {
+      "de": "Stil und Federstrich",
+      "en": "The writer’s style",
+      "fr": "La plume de l’auteur"
+    }
+  },
+  {
+    "id": "077",
+    "path": "plates/077.svg",
+    "sha256": "6eddb2ebefd5f9ef721000cde978b2966d287af6f96f5887064cb407ecb2112b",
+    "title": {
+      "de": "Ein Gedicht blüht auf",
+      "en": "A poem in bloom",
+      "fr": "Un poème en fleurs"
+    }
+  },
+  {
+    "id": "078",
+    "path": "plates/078.svg",
+    "sha256": "dacd27188b20dae5ae969ae4ac8fb161072a943feef79ce7e7c5c5e3d78c5d3e",
+    "title": {
+      "de": "Quellen vergleichen",
+      "en": "Comparing sources",
+      "fr": "Comparer les sources"
+    }
+  },
+  {
+    "id": "079",
+    "path": "plates/079.svg",
+    "sha256": "060fec5ce32c515ae8c9f149e940cc3e980b4c65e545d2499ed3598fe71f0898",
+    "title": {
+      "de": "Zwischen zwei Sprachen",
+      "en": "Between two languages",
+      "fr": "Entre deux langues"
+    }
+  },
+  {
+    "id": "080",
+    "path": "plates/080.svg",
+    "sha256": "5b2e0ca9083349123b51224d967d0699ea3e0ba8e5deca99164e6f66410f77f8",
+    "title": {
+      "de": "Eine Position begründen",
+      "en": "Making a case",
+      "fr": "Défendre un avis"
+    }
+  },
+  {
+    "id": "081",
+    "path": "plates/081.svg",
+    "sha256": "dae2952b2ce423c8b68dc668f73e2672fbfe782619ee96085f27a188f70cf20f",
+    "title": {
+      "de": "Roman mit Großstadtkulisse",
+      "en": "A novel set in the city",
+      "fr": "Roman en pleine ville"
+    }
+  },
+  {
+    "id": "082",
+    "path": "plates/082.svg",
+    "sha256": "4e29f3a0cac701739851df11c2e5346cfd79e06bd07b0fbb96244c6f6a5d3e45",
+    "title": {
+      "de": "Klassiker bei Kerzenlicht",
+      "en": "Classics by candlelight",
+      "fr": "Un classique à la bougie"
+    }
+  },
+  {
+    "id": "083",
+    "path": "plates/083.svg",
+    "sha256": "a29b6f5f886282d966bd02876e890b656a7e749b8c0d0a30cac8967efbb0c38f",
+    "title": {
+      "de": "Rede mit Stichwortkarten",
+      "en": "Speaking from cue cards",
+      "fr": "Parler avec des fiches"
+    }
+  },
+  {
+    "id": "084",
+    "path": "plates/084.svg",
+    "sha256": "a5e202cd1f7cdfa6a2224b177c1aa3dfc0764e7700812fd89f53116f6b7a937e",
+    "title": {
+      "de": "Üben unter Zeitdruck",
+      "en": "Timed practice",
+      "fr": "Entraînement chronométré"
+    }
+  },
+  {
+    "id": "085",
+    "path": "plates/085.svg",
+    "sha256": "6d3dead8034c5b965f2c53519052598d73d65bc5aa9c82fe7255a4b043dbda7e",
+    "title": {
+      "de": "Stadt unter Beobachtung",
+      "en": "City under surveillance",
+      "fr": "Ville sous surveillance"
+    }
+  },
+  {
+    "id": "086",
+    "path": "plates/086.svg",
+    "sha256": "a071fbfdaa6b0e28b4f7f41cf4d4d78f6d4593c9812011950c28aaab3c40dde8",
+    "title": {
+      "de": "Die Welt im Gespräch",
+      "en": "A world in discussion",
+      "fr": "Le monde en débat"
+    }
+  },
+  {
+    "id": "087",
+    "path": "plates/087.svg",
+    "sha256": "27b71c735ee5b0e73bd0dfd001d7582159ea5ab1bcd1f355ad73fd6c68623e7e",
+    "title": {
+      "de": "Ein Experiment abwägen",
+      "en": "Weighing an experiment",
+      "fr": "Le poids d’une expérience"
+    }
+  },
+  {
+    "id": "088",
+    "path": "plates/088.svg",
+    "sha256": "36c360ab8541d3d540692edcf8bf3c6c1284560f28144c0fa55f4c82465e73f2",
+    "title": {
+      "de": "Auf Shakespeares Bühne",
+      "en": "On Shakespeare’s stage",
+      "fr": "Sur la scène de Shakespeare"
+    }
+  },
+  {
+    "id": "089",
+    "path": "plates/089.svg",
+    "sha256": "ae0826f1d5c1be88ca21ea8510b9a4117f3b81e4b26c7bacbd8702f020369109",
+    "title": {
+      "de": "Im Parlament sprechen",
+      "en": "Speaking in parliament",
+      "fr": "Discours au parlement"
+    }
+  },
+  {
+    "id": "090",
+    "path": "plates/090.svg",
+    "sha256": "a1c80ebacf4fc24cc97ef3c1dc65258f835772faa494bd5ef3b3e48c93ba6eac",
+    "title": {
+      "de": "Sachtext mit Schaubild",
+      "en": "An essay with a chart",
+      "fr": "Essai avec graphique"
+    }
+  },
+  {
+    "id": "091",
+    "path": "plates/091.svg",
+    "sha256": "ade99db7c84a55ae2f682d3987fff64bc0c3852b38bae4b4d735203dab688c08",
+    "title": {
+      "de": "Fachtexte vermitteln",
+      "en": "Making research accessible",
+      "fr": "Expliquer un texte scientifique"
+    }
+  },
+  {
+    "id": "092",
+    "path": "plates/092.svg",
+    "sha256": "e20c948e2ff42a49ff3ce05d2df739944027fa67ff5ab8c9e583169dfa2d0349",
+    "title": {
+      "de": "Viele Stimmen der Geschichte",
+      "en": "Many voices in history",
+      "fr": "Plusieurs voix de l’histoire"
+    }
+  },
+  {
+    "id": "093",
+    "path": "plates/093.svg",
+    "sha256": "1485f158a2ecd5c9b41bc74b553383b5fb3ae8ce9538c545cd91534a12739f79",
+    "title": {
+      "de": "Vom ersten bis zum letzten Kapitel",
+      "en": "From first chapter to last",
+      "fr": "Du début à la fin"
+    }
+  },
+  {
+    "id": "094",
+    "path": "plates/094.svg",
+    "sha256": "5bfbb60133adbe76a41bc29102f5791ea1b63d81fa1c57d838a82c2c1b6511b0",
+    "title": {
+      "de": "Ein Prüfungsgespräch üben",
+      "en": "Practising an oral exam",
+      "fr": "Simuler un oral"
+    }
+  },
+  {
+    "id": "095",
+    "path": "plates/095.svg",
+    "sha256": "29d571cfcd169e1b3498efb2d1272d7a3bd2907e0439ba85aa8762c885a7183a",
+    "title": {
+      "de": "Genau lesen und untersuchen",
+      "en": "Reading closely",
+      "fr": "Lire de près"
+    }
+  },
+  {
+    "id": "096",
+    "path": "plates/096.svg",
+    "sha256": "7beaf187cc9cc1658d783ff0302e3302a421a2f91a9ca3361de27dc22e2cf549",
+    "title": {
+      "de": "Kommentar zum Entwurf",
+      "en": "Comments on a draft",
+      "fr": "Annoter un brouillon"
+    }
+  },
+  {
+    "id": "097",
+    "path": "plates/097.svg",
+    "sha256": "08ecd400ca901bad37fffabe94ef880a0d6026694cc1afce5225a170c6d99fac",
+    "title": {
+      "de": "Mein Platz in der globalen Wirtschaft",
+      "en": "My role in a global economy",
+      "fr": "Ma place dans l’économie mondiale"
+    }
+  },
+  {
+    "id": "098",
+    "path": "plates/098.svg",
+    "sha256": "f61deac1731c2252022345e147eb2b731cd7ae885db8d4f1e4b324797bbf6b1f",
+    "title": {
+      "de": "Politik in der Talkrunde",
+      "en": "Political talk show",
+      "fr": "Débat politique à l’écran"
+    }
+  },
+  {
+    "id": "099",
+    "path": "plates/099.svg",
+    "sha256": "c58afb08f77a2d37945416277b62b6058e76877b891d2932bd01592498d36dde",
+    "title": {
+      "de": "Stadt der Gegensätze",
+      "en": "City of contrasts",
+      "fr": "Ville de contrastes"
+    }
+  },
+  {
+    "id": "100",
+    "path": "plates/100.svg",
+    "sha256": "4ad3333073cf07ffdf027f90deb32d79aa0eb4a1b5f6125a87ba82fe845d5d90",
+    "title": {
+      "de": "Gedichte am Mikrofon",
+      "en": "Poetry at the microphone",
+      "fr": "Poésie au micro"
+    }
+  },
+  {
+    "id": "101",
+    "path": "plates/101.svg",
+    "sha256": "5f6ee6aefdb7c8f7e2a2c16bbfaf5afbf2fcd4b8311512bfc168bef0f7b9065f",
+    "title": {
+      "de": "Was die Öffentlichkeit denkt",
+      "en": "What the public thinks",
+      "fr": "L’avis du public"
+    }
+  },
+  {
+    "id": "102",
+    "path": "plates/102.svg",
+    "sha256": "d6a9a5bda9f42931b55233627ae07e8e80ae5462c801ef94feedfe8ec6335b6a",
+    "title": {
+      "de": "Politische Texte verständlich machen",
+      "en": "Explaining public policy",
+      "fr": "Expliquer une politique publique"
+    }
+  },
+  {
+    "id": "103",
+    "path": "plates/103.svg",
+    "sha256": "2829fd51693f84f589f8a0a193f5a539162428748fa7c6f2a756beb4771f70a5",
+    "title": {
+      "de": "Abituraufsatz schreiben",
+      "en": "Writing the final essay",
+      "fr": "Écrire la dissertation"
+    }
+  },
+  {
+    "id": "104",
+    "path": "plates/104.svg",
+    "sha256": "f7e1133e5c56a5858edb4ae0f4c665425141f271ec8500e52ebd4cc0b2af5b05",
+    "title": {
+      "de": "Den Prüfungstext verstehen",
+      "en": "Reading for understanding",
+      "fr": "Comprendre le sujet"
+    }
+  },
+  {
+    "id": "105",
+    "path": "plates/105.svg",
+    "sha256": "835b2a34c750d0fe4f1c823543429eca1a16eafa467eb8daec02778a30f504ea",
+    "title": {
+      "de": "Argumente im Text untersuchen",
+      "en": "Examining the argument",
+      "fr": "Étudier les arguments"
+    }
+  },
+  {
+    "id": "106",
+    "path": "plates/106.svg",
+    "sha256": "661b0c9f6a249fc0a10ad0ffd3f26202369de28b26639c7886c484f01032a992",
+    "title": {
+      "de": "Mündliche Prüfung durchspielen",
+      "en": "Rehearsing the oral exam",
+      "fr": "Répétition de l’oral"
+    }
+  },
+  {
+    "id": "107",
+    "path": "plates/107.svg",
+    "sha256": "399bfed3c5d96cd4915c1bde5c3523376baccd76672d29ede9178914eee554c3",
+    "title": {
+      "de": "Eine Streitfrage diskutieren",
+      "en": "Debating an issue",
+      "fr": "Débattre d’une question"
+    }
+  },
+  {
+    "id": "108",
+    "path": "plates/108.svg",
+    "sha256": "cb236ed55b7a0e61393ecaedf47ee0190b5e5cb839da0911e51e91cbc152dfe3",
+    "title": {
+      "de": "Mappe weiterreichen",
+      "en": "Passing on the folder",
+      "fr": "Passer le dossier"
+    }
+  },
+  {
+    "id": "109",
+    "path": "plates/109.svg",
+    "sha256": "b4018b0ecb33691c63e1aa4f8543ed2be04ebcc08f6e860113c96921caa87d1f",
+    "title": {
+      "de": "Nach der zehnten Klasse",
+      "en": "After year ten",
+      "fr": "Après la dixième classe"
+    }
+  },
+  {
+    "id": "110",
+    "path": "plates/110.svg",
+    "sha256": "c5854aeb334c9b12c1ca73e3c5d17e50ffae80153616f583806289575a7b7d79",
+    "title": {
+      "de": "Am Bildschirm arbeiten",
+      "en": "Working on screen",
+      "fr": "Travailler sur écran"
+    }
+  },
+  {
+    "id": "111",
+    "path": "plates/111.svg",
+    "sha256": "319ba3ee9fa4486ea3c211f335de314764b4c99e01a12f2051653e785121d485",
+    "title": {
+      "de": "Känguru vor der Stadt",
+      "en": "Kangaroo by the city",
+      "fr": "Kangourou près de la ville"
+    }
+  },
+  {
+    "id": "112",
+    "path": "plates/112.svg",
+    "sha256": "6735df2dfe4b28d7b6d58e31affff4ddd1695392cc00da82710ac9b2038c64bb",
+    "title": {
+      "de": "Wahrheit im Netz",
+      "en": "Truth online",
+      "fr": "Vérité en ligne"
+    }
+  },
+  {
+    "id": "113",
+    "path": "plates/113.svg",
+    "sha256": "4defb4285c4dd7bfa67b2e7d1dcb3c24e17334d16b8d5ef9e80c2bece48ce710",
+    "title": {
+      "de": "Eine Arbeitsanweisung erklären",
+      "en": "Explaining work instructions",
+      "fr": "Expliquer une consigne"
+    }
+  },
+  {
+    "id": "114",
+    "path": "plates/114.svg",
+    "sha256": "37255fa2d850bb7fc25251a07afa27184126b3c82f725695a4a2d1f993361aa0",
+    "title": {
+      "de": "Das Wort ergreifen",
+      "en": "Speaking up",
+      "fr": "Prendre la parole"
+    }
+  },
+  {
+    "id": "115",
+    "path": "plates/115.svg",
+    "sha256": "e188993986c4de4e15a870e5c572b74752571653a64e7e7f5c70638584f2a850",
+    "title": {
+      "de": "Jugend und Zukunft",
+      "en": "Youth and the future",
+      "fr": "Jeunesse et avenir"
+    }
+  },
+  {
+    "id": "116",
+    "path": "plates/116.svg",
+    "sha256": "653ea41caa2744f64ec5f867c8d1e7d99948f8c36f9cf0263d8b7f57ffdd6acf",
+    "title": {
+      "de": "Ein Projekt präsentieren",
+      "en": "Presenting a project",
+      "fr": "Présenter un projet"
+    }
+  },
+  {
+    "id": "117",
+    "path": "plates/117.svg",
+    "sha256": "67813da246231c321768c995522def59f72e3b0d286a99511a78f1004fd86507",
+    "title": {
+      "de": "Auf die Abschlussprüfung vorbereiten",
+      "en": "Getting ready for finals",
+      "fr": "Préparer l’examen final"
+    }
+  },
+  {
+    "id": "118",
+    "path": "plates/118.svg",
+    "sha256": "3dc22456e13c12917919b9a3e4cc04e7ab366417b9ccefa1d78fb7474a4000d4",
+    "title": {
+      "de": "Auf der Karte die Herkunft zeigen",
+      "en": "Showing where I’m from",
+      "fr": "Montrer d’où je viens"
+    }
+  },
+  {
+    "id": "119",
+    "path": "plates/119.svg",
+    "sha256": "00a674a11f545e5f24edde99c07da51a08556fa19b987a8ec157d84aabc67736",
+    "title": {
+      "de": "Preise im Supermarkt",
+      "en": "Prices at the supermarket",
+      "fr": "Prix au supermarché"
+    }
+  },
+  {
+    "id": "120",
+    "path": "plates/120.svg",
+    "sha256": "53c32ec26f6487947490b2dccaecc5738303afdbdcd40d9906c6ab9bd416e2f5",
+    "title": {
+      "de": "Die Woche organisieren",
+      "en": "Planning the week",
+      "fr": "Organiser la semaine"
+    }
+  },
+  {
+    "id": "121",
+    "path": "plates/121.svg",
+    "sha256": "d5128a15f54d9ae19a2b250cf31a923679f3c6fe680a683dfc0356041b3c6e34",
+    "title": {
+      "de": "Mit Schutzhelm auf der Baustelle",
+      "en": "Hard hat on site",
+      "fr": "Casque de chantier"
+    }
+  },
+  {
+    "id": "122",
+    "path": "plates/122.svg",
+    "sha256": "cefccf587495201ac67a9ab7b05481c71c00ea058ec3d22748169ae72f076543",
+    "title": {
+      "de": "Unterwegs mit Gepäck",
+      "en": "Travelling with luggage",
+      "fr": "En voyage avec des bagages"
+    }
+  },
+  {
+    "id": "123",
+    "path": "plates/123.svg",
+    "sha256": "631bbaad64d3d9125f39c16ffad1fd66f082fdbceacd15c7da603952c84ea498",
+    "title": {
+      "de": "Stellenanzeige finden",
+      "en": "Finding a vacancy",
+      "fr": "Repérer une offre d’emploi"
+    }
+  },
+  {
+    "id": "124",
+    "path": "plates/124.svg",
+    "sha256": "086c47c164e5c52f1697ac7ed35afe7ec7e9991aec1251fd5f77e9a435dfac1c",
+    "title": {
+      "de": "Schlüssel zur Mietwohnung",
+      "en": "The keys to a rented flat",
+      "fr": "Clés du logement"
+    }
+  },
+  {
+    "id": "125",
+    "path": "plates/125.svg",
+    "sha256": "6542b61efaa8846db017ec5ea84a26468ae4094aa8afea2abfb29c4a9f7cfe02",
+    "title": {
+      "de": "Rezept in der Apotheke",
+      "en": "A prescription at the pharmacy",
+      "fr": "Ordonnance à la pharmacie"
+    }
+  },
+  {
+    "id": "126",
+    "path": "plates/126.svg",
+    "sha256": "6ef1f289cb684b8009537b4f6f349e4788e91f0c892ce825732f23b95665476b",
+    "title": {
+      "de": "Am Schalter",
+      "en": "At the counter",
+      "fr": "Au guichet"
+    }
+  },
+  {
+    "id": "127",
+    "path": "plates/127.svg",
+    "sha256": "a2171d2f4faa5565500473f6cc22ad61e72e7031f64c136c7e46ac9113ec41c9",
+    "title": {
+      "de": "Geld für die Reise",
+      "en": "Saving for a trip",
+      "fr": "Économiser pour un voyage"
+    }
+  },
+  {
+    "id": "128",
+    "path": "plates/128.svg",
+    "sha256": "4463fde7f48ddff7fb32320449f2c3c31689141539712a5581005844290e18a1",
+    "title": {
+      "de": "Tischtennis zu zweit",
+      "en": "Playing table tennis",
+      "fr": "Une partie de ping-pong"
+    }
+  },
+  {
+    "id": "129",
+    "path": "plates/129.svg",
+    "sha256": "13ddcce5a07854637eb9a2e5b32213b6669482fdaadcbe66f4479f17d2bf2d98",
+    "title": {
+      "de": "Ein Fest feiern",
+      "en": "A celebration",
+      "fr": "Faire la fête"
+    }
+  },
+  {
+    "id": "130",
+    "path": "plates/130.svg",
+    "sha256": "38d1dfef32587adcadb3eacc8531a85377e3891561d604ed3327be41b2ca0024",
+    "title": {
+      "de": "Was gestern geschah",
+      "en": "What happened yesterday",
+      "fr": "Ce qui s’est passé hier"
+    }
+  },
+  {
+    "id": "131",
+    "path": "plates/131.svg",
+    "sha256": "a6dcaf903f663e533bf265bfc344d140cf623853d41fbecc8ae7c35d27164290",
+    "title": {
+      "de": "Vom Weltraum träumen",
+      "en": "Dreaming of space",
+      "fr": "Rêver d’espace"
+    }
+  },
+  {
+    "id": "132",
+    "path": "plates/132.svg",
+    "sha256": "60fd3ee0ab2c0413d9493d2558017584f52e9da5973fba64e529bbb8c0fb4cc5",
+    "title": {
+      "de": "Unterwegs mit dem Handy",
+      "en": "Phone on the go",
+      "fr": "Le téléphone au quotidien"
+    }
+  },
+  {
+    "id": "133",
+    "path": "plates/133.svg",
+    "sha256": "9a9a5e773c361059eb8ed9d00ab21b9e406889bf327a41fe9594d1af2c851d3a",
+    "title": {
+      "de": "Müll trennen",
+      "en": "Sorting waste",
+      "fr": "Trier les déchets"
+    }
+  },
+  {
+    "id": "134",
+    "path": "plates/134.svg",
+    "sha256": "94be690586f03558f223e48cb8be5e469ccb462503f133d2f6886b43cbbac21b",
+    "title": {
+      "de": "Im Familienalbum blättern",
+      "en": "Looking through the family album",
+      "fr": "Feuilleter l’album de famille"
+    }
+  },
+  {
+    "id": "135",
+    "path": "plates/135.svg",
+    "sha256": "8726f0cf318bae6d30436bd4e9a8792abeed6d8188212ef9c4668fa39177bce4",
+    "title": {
+      "de": "Ankunft in Basel",
+      "en": "Arriving in Basel",
+      "fr": "Arrivée à Bâle"
+    }
+  },
+  {
+    "id": "136",
+    "path": "plates/136.svg",
+    "sha256": "241eedc0fa18d7d3a544328bf1dc44835e7750a33a86cfaa39ed5d1c28d2a0d2",
+    "title": {
+      "de": "Im Vorstellungsgespräch",
+      "en": "At a job interview",
+      "fr": "En entretien d’embauche"
+    }
+  },
+  {
+    "id": "137",
+    "path": "plates/137.svg",
+    "sha256": "ff2ce2746bd97c682bb3f737b1329a77a1f8030d22d4c22dc437e15b2703f846",
+    "title": {
+      "de": "Lesen für das Studium",
+      "en": "Studying for a degree",
+      "fr": "Lire pour ses études"
+    }
+  },
+  {
+    "id": "138",
+    "path": "plates/138.svg",
+    "sha256": "4b478aadaa40aaddf72ca4b91d0e1fa387d8fea89793770fc2dde439deadc02e",
+    "title": {
+      "de": "Ärztliche Untersuchung",
+      "en": "A medical check-up",
+      "fr": "Une consultation médicale"
+    }
+  },
+  {
+    "id": "139",
+    "path": "plates/139.svg",
+    "sha256": "f076a4fd8c183b73cb28f1e9ed7904f700fee1552ffc2294ab4f34f8671b04ce",
+    "title": {
+      "de": "Eine E-Mail am Laptop",
+      "en": "Email on a laptop",
+      "fr": "Un courriel sur ordinateur"
+    }
+  },
+  {
+    "id": "140",
+    "path": "plates/140.svg",
+    "sha256": "7f1955a4e29ef8de0999075218e931b41f697a31666e945d481dd7efed91d928",
+    "title": {
+      "de": "Umweltfreundlich unterwegs",
+      "en": "Greener travel",
+      "fr": "Se déplacer autrement"
+    }
+  },
+  {
+    "id": "141",
+    "path": "plates/141.svg",
+    "sha256": "9f60ee7aee305a057a4390a1e8453999a33ac235f554c6441e6007a29ad7d9b7",
+    "title": {
+      "de": "Ein Missverständnis klären",
+      "en": "Clearing up a misunderstanding",
+      "fr": "Dissiper un malentendu"
+    }
+  },
+  {
+    "id": "142",
+    "path": "plates/142.svg",
+    "sha256": "b332227c09d4d8dc144553296b14acbfc902fdb4e98f9211d538130592055450",
+    "title": {
+      "de": "Zwischen Stadt und Land",
+      "en": "Between city and countryside",
+      "fr": "Entre ville et campagne"
+    }
+  },
+  {
+    "id": "143",
+    "path": "plates/143.svg",
+    "sha256": "9409b191b6ef44abc783ccdd898ff079b85f247ef22c64415354419364ae4c15",
+    "title": {
+      "de": "Den Kassenbon prüfen",
+      "en": "Checking the receipt",
+      "fr": "Vérifier le ticket de caisse"
+    }
+  },
+  {
+    "id": "144",
+    "path": "plates/144.svg",
+    "sha256": "048d6c07414a3fff319b876a93427cc484e36a34bc1f7f05cef3affc986afc18",
+    "title": {
+      "de": "Eine Stimme abgeben",
+      "en": "Casting a vote",
+      "fr": "Déposer un bulletin"
+    }
+  },
+  {
+    "id": "145",
+    "path": "plates/145.svg",
+    "sha256": "931d11e27497466523878b0bff4b27d8fe22706f24655da829199644520e1f6e",
+    "title": {
+      "de": "Rücken an Rücken",
+      "en": "Back to back",
+      "fr": "Dos à dos"
+    }
+  },
+  {
+    "id": "146",
+    "path": "plates/146.svg",
+    "sha256": "6dff4474bf30fff09503b3a820018abaddbb4296cda6a70f1e0f8dd7f3020bd2",
+    "title": {
+      "de": "Flugauto über der Stadt",
+      "en": "A flying car above the city",
+      "fr": "Une voiture volante en ville"
+    }
+  },
+  {
+    "id": "147",
+    "path": "plates/147.svg",
+    "sha256": "10fa01faed2c036ae50782112a6e8dbf90625548028d7078b670634171b50ef6",
+    "title": {
+      "de": "Vor laufender Kamera",
+      "en": "Reporting on camera",
+      "fr": "Devant la caméra"
+    }
+  },
+  {
+    "id": "148",
+    "path": "plates/148.svg",
+    "sha256": "46c150fbe679d6449ad7164a86eb07b80005d934456b261ba3b89d1dc8230dfc",
+    "title": {
+      "de": "Ein Atom erklären",
+      "en": "Explaining an atom",
+      "fr": "Expliquer un atome"
+    }
+  },
+  {
+    "id": "149",
+    "path": "plates/149.svg",
+    "sha256": "8e1be89b0b468ac5c3892f804c7789a6ec00705455fce33f422bf3a5362fdc43",
+    "title": {
+      "de": "Generationen auf der Wippe",
+      "en": "Generations on a seesaw",
+      "fr": "Générations sur une balançoire"
+    }
+  },
+  {
+    "id": "150",
+    "path": "plates/150.svg",
+    "sha256": "bc52d68148eb4123746fa5291ab83ec17b349fcedbb3d3cc2e91e54af2e3e3b5",
+    "title": {
+      "de": "Handschlag mit einem Roboter",
+      "en": "A handshake with a robot",
+      "fr": "Une poignée de main avec un robot"
+    }
+  },
+  {
+    "id": "151",
+    "path": "plates/151.svg",
+    "sha256": "ec0b98c791fbb5580f3d20272c11017c4e8f806ba86c4d11c9d3245001f42374",
+    "title": {
+      "de": "Gemeinsam im Museum",
+      "en": "At the museum together",
+      "fr": "Ensemble au musée"
+    }
+  },
+  {
+    "id": "152",
+    "path": "plates/152.svg",
+    "sha256": "d6a0ce348a00285b8c8ed66fd590b3051f61efd9ed78090026997357fb0858d1",
+    "title": {
+      "de": "Eine Tür öffnen",
+      "en": "Opening the door",
+      "fr": "Ouvrir la porte"
+    }
+  },
+  {
+    "id": "153",
+    "path": "plates/153.svg",
+    "sha256": "a91a32847d6592e8629f7308a25b1b4b8737ea3ec8b9130bc17bd5a68e2c730b",
+    "title": {
+      "de": "Unterstützung beim Gehen",
+      "en": "A helping hand while walking",
+      "fr": "Aider à marcher"
+    }
+  },
+  {
+    "id": "154",
+    "path": "plates/154.svg",
+    "sha256": "a9a186c6f0b98a6fa3b6e3b50f8a72980fd791e41aa0024597627bcae6c6bb87",
+    "title": {
+      "de": "Was Emissionen kosten",
+      "en": "The cost of emissions",
+      "fr": "Le coût des émissions"
+    }
+  },
+  {
+    "id": "155",
+    "path": "plates/155.svg",
+    "sha256": "1d81f08812997e4787191a2da41343364cc7d77fb9e3ec26b8b0c726f3c3142e",
+    "title": {
+      "de": "Unter Leistungsdruck",
+      "en": "Under pressure at school",
+      "fr": "La pression scolaire"
+    }
+  },
+  {
+    "id": "156",
+    "path": "plates/156.svg",
+    "sha256": "aa1ec170d6b1743a6b3e30e37de6ab200a7602727134de6e498b0d83877cb582",
+    "title": {
+      "de": "Ein geschütztes Smartphone",
+      "en": "A locked smartphone",
+      "fr": "Un smartphone verrouillé"
+    }
+  },
+  {
+    "id": "157",
+    "path": "plates/157.svg",
+    "sha256": "280d3de9863bb3442db8bcfa811c4773b2b5675fb81c0ce83f052228921d03a8",
+    "title": {
+      "de": "Der Warenkorb hebt ab",
+      "en": "A shopping basket takes off",
+      "fr": "Le panier s’envole"
+    }
+  },
+  {
+    "id": "158",
+    "path": "plates/158.svg",
+    "sha256": "ee199ef924d0b79991a5a4821eb54afe93a0c0320f538f6f3dd9b1294d70dbec",
+    "title": {
+      "de": "Zwei Stimmen aus einem Buch",
+      "en": "Two voices from a book",
+      "fr": "Deux voix dans un livre"
+    }
+  },
+  {
+    "id": "159",
+    "path": "plates/159.svg",
+    "sha256": "519133d56a41f9661777d5428fb5662d7070125d43cd2ce1687826189c3318bc",
+    "title": {
+      "de": "Den Text unter die Lupe nehmen",
+      "en": "A text under the magnifying glass",
+      "fr": "Un texte à la loupe"
+    }
+  },
+  {
+    "id": "160",
+    "path": "plates/160.svg",
+    "sha256": "fd3e4ce72848eb634553fa349b5656e2e5c51bd60beee7998b6307f08feb52a8",
+    "title": {
+      "de": "Politische Rede am Pult",
+      "en": "A political speech at the podium",
+      "fr": "Un discours politique à la tribune"
+    }
+  },
+  {
+    "id": "161",
+    "path": "plates/161.svg",
+    "sha256": "b6876b511f5e1da4e716550c4b2cdb83a06079ef92b5c49d2b86ecf804d579ae",
+    "title": {
+      "de": "Der Blick durchs Mikroskop",
+      "en": "Looking through a microscope",
+      "fr": "Au microscope"
+    }
+  },
+  {
+    "id": "162",
+    "path": "plates/162.svg",
+    "sha256": "768bdd499896f3e8feb54fe0189eaa4bc53504a094fb4d4286e3392633fe1e19",
+    "title": {
+      "de": "Eine Skulptur betrachten",
+      "en": "Looking at a sculpture",
+      "fr": "Contempler une sculpture"
+    }
+  },
+  {
+    "id": "163",
+    "path": "plates/163.svg",
+    "sha256": "1d0ffc92d95052028b4388fb89810cce7e09c13f11d886fc84a9e507cf74fc39",
+    "title": {
+      "de": "Eine Person und viele Sprachen",
+      "en": "One person and many languages",
+      "fr": "Une personne et plusieurs langues"
+    }
+  },
+  {
+    "id": "164",
+    "path": "plates/164.svg",
+    "sha256": "48ba845b27b0c5247fd03a3ef5a7c5a162f80111089097876735b2d772dbbcbd",
+    "title": {
+      "de": "Die Welt neu betrachten",
+      "en": "A closer look at the world",
+      "fr": "Le monde à la loupe"
+    }
+  },
+  {
+    "id": "165",
+    "path": "plates/165.svg",
+    "sha256": "cb30b302c8761682bd39a8a19e7e32daf039c8fee262f5bda579d6e324e16201",
+    "title": {
+      "de": "Eine Schriftrolle lesen",
+      "en": "Reading a scroll",
+      "fr": "Lire un rouleau ancien"
+    }
+  },
+  {
+    "id": "166",
+    "path": "plates/166.svg",
+    "sha256": "a3969cebe86ce8e0afe3de84ee40039aa32cb4338ba97a683b922df2cd8635bb",
+    "title": {
+      "de": "Ein Philosoph denkt nach",
+      "en": "A philosopher in thought",
+      "fr": "Un philosophe en pleine réflexion"
+    }
+  },
+  {
+    "id": "167",
+    "path": "plates/167.svg",
+    "sha256": "3cf8bc1e7c02d0c601ae8aed82233e69e5f85c0eb5a8a2fc7c72cf12ec987b7d",
+    "title": {
+      "de": "Recht und Medizin",
+      "en": "Law and medicine",
+      "fr": "Droit et médecine"
+    }
+  },
+  {
+    "id": "168",
+    "path": "plates/168.svg",
+    "sha256": "af170d7d3b90d96566a733c9a9b76b8312fd1b1a99d671520ebbb03350d01a5a",
+    "title": {
+      "de": "Mit Gesten überzeugen",
+      "en": "Persuasion through gestures",
+      "fr": "Convaincre par le geste"
+    }
+  },
+  {
+    "id": "169",
+    "path": "plates/169.svg",
+    "sha256": "fa36fc8a7c5c30631ddcda963b0f318b1300bfcb03ed46deabf78e9b0ddcef16",
+    "title": {
+      "de": "Ein Käfer im Roman",
+      "en": "A beetle in a novel",
+      "fr": "Un insecte dans un roman"
+    }
+  },
+  {
+    "id": "170",
+    "path": "plates/170.svg",
+    "sha256": "25c765b57add36cc2801117f97619bf59a376a2ab5812ee70c1b022bb787f650",
+    "title": {
+      "de": "Ein Autor liest vor",
+      "en": "An author reads aloud",
+      "fr": "Un auteur lit à voix haute"
+    }
+  },
+  {
+    "id": "171",
+    "path": "plates/171.svg",
+    "sha256": "f08cd6a57b05e9cbf0b4c30c034aec860718005064eeebe12a71d43210ba5e3f",
+    "title": {
+      "de": "Farben auf der Palette",
+      "en": "Colours on a palette",
+      "fr": "Les couleurs sur la palette"
+    }
+  },
+  {
+    "id": "172",
+    "path": "plates/172.svg",
+    "sha256": "dac825fa2e461c5d977d2bc37a7d2a3e68867aebf31910a1b46259138163ff68",
+    "title": {
+      "de": "Obst am Marktstand",
+      "en": "Fruit at the market stall",
+      "fr": "Des fruits au marché"
+    }
+  },
+  {
+    "id": "173",
+    "path": "plates/173.svg",
+    "sha256": "fc48dd3c62247c119d562fa5068e8bdf4359a44062fac30856261bd507fec942",
+    "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?",
+      "fr": "Quelle heure est-il ?"
+    }
+  },
+  {
+    "id": "174",
+    "path": "plates/174.svg",
+    "sha256": "d80ff8ca45713d33201afff742c12e89964429196453732ac4d0b90e93297616",
+    "title": {
+      "de": "Ein Vogel auf einer Feder",
+      "en": "A bird on a quill",
+      "fr": "Un oiseau sur une plume"
+    }
+  },
+  {
+    "id": "175",
+    "path": "plates/175.svg",
+    "sha256": "d89c9759934003da6fe32802c6f9129c2ef0639c4cf8fdd5c35444175f84381d",
+    "title": {
+      "de": "Straßburg entdecken",
+      "en": "Exploring Strasbourg",
+      "fr": "Découvrir Strasbourg"
+    }
+  },
+  {
+    "id": "176",
+    "path": "plates/176.svg",
+    "sha256": "8474f8c18594ccdcddd81be0085ebd5df9a65787484fe19fb43fe918b95eb1f5",
+    "title": {
+      "de": "Selbstporträt vor dem Spiegel",
+      "en": "Self-portrait in a mirror",
+      "fr": "Autoportrait devant le miroir"
+    }
+  },
+  {
+    "id": "177",
+    "path": "plates/177.svg",
+    "sha256": "badf2245feb77732c4473cca79b48c754dc1caa79709dcce8e37e0591f9ca7db",
+    "title": {
+      "de": "Zu Fuß durch mein Viertel",
+      "en": "Walking through my neighbourhood",
+      "fr": "À pied dans mon quartier"
+    }
+  },
+  {
+    "id": "178",
+    "path": "plates/178.svg",
+    "sha256": "3b9614999882fad1254e059ac3487a7f5c8a46d729660a1f75f671517e8d1f0e",
+    "title": {
+      "de": "Die Familie am Tisch",
+      "en": "A family at the table",
+      "fr": "La famille à table"
+    }
+  },
+  {
+    "id": "179",
+    "path": "plates/179.svg",
+    "sha256": "5602e633a769009e73f8d6c6c7f8316dcd7932ee434a48c39d2f2a75b466029e",
+    "title": {
+      "de": "Ein Segelboot vor der Bretagne",
+      "en": "Sailing off Brittany",
+      "fr": "Un voilier au large de la Bretagne"
+    }
+  },
+  {
+    "id": "180",
+    "path": "plates/180.svg",
+    "sha256": "fca1b589cf45950d8aa23ead1f2eb2fc6e931bba11574600b78545bd27ff23c8",
+    "title": {
+      "de": "Das Ahornblatt in der Sprechblase",
+      "en": "A maple leaf in a speech bubble",
+      "fr": "Une feuille d’érable dans une bulle"
+    }
+  },
+  {
+    "id": "181",
+    "path": "plates/181.svg",
+    "sha256": "0b40acc8a6950b537828191ea296545ff01a5a3eeb076a35d1b8d93d7f66abd3",
+    "title": {
+      "de": "Stufe für Stufe zum Stern",
+      "en": "One step closer to the star",
+      "fr": "Pas à pas vers l’étoile"
+    }
+  },
+  {
+    "id": "182",
+    "path": "plates/182.svg",
+    "sha256": "e57dc83cf5dc2a5a6f32b24f9ee66b559834c6f34d70806e350cdecd6277b661",
+    "title": {
+      "de": "Briefwechsel mit Montréal",
+      "en": "Exchanging letters with Montreal",
+      "fr": "Correspondance avec Montréal"
+    }
+  },
+  {
+    "id": "183",
+    "path": "plates/183.svg",
+    "sha256": "ffb73b92f7792511dd8f42e582441d7d01e0adada35703f8af7ec1839a904fad",
+    "title": {
+      "de": "Mit Kopfhörern und Tablet",
+      "en": "Headphones and a tablet",
+      "fr": "Avec un casque et une tablette"
+    }
+  },
+  {
+    "id": "184",
+    "path": "plates/184.svg",
+    "sha256": "968f56787ae0f04493fc8bed89e6f9de4e42db790d531bcb0c426ab1442f24a0",
+    "title": {
+      "de": "Sprechblasen rund um den Globus",
+      "en": "Speech bubbles around the globe",
+      "fr": "Des bulles autour du globe"
+    }
+  },
+  {
+    "id": "185",
+    "path": "plates/185.svg",
+    "sha256": "cf914e3563c7e57e9b1998a5c8b8509bb64fa87403f7fde6b847cafa8809c713",
+    "title": {
+      "de": "Vom langen Text zur Kurzfassung",
+      "en": "Turning a long text into a short note",
+      "fr": "Du texte long au résumé"
+    }
+  },
+  {
+    "id": "186",
+    "path": "plates/186.svg",
+    "sha256": "dee5f2c89d76c2a6bcdbda1b79c4b9e8aef83099da892f9ba1a5ce17d30e0130",
+    "title": {
+      "de": "Ein Musiker spielt Oud",
+      "en": "A musician playing the oud",
+      "fr": "Un musicien joue du oud"
+    }
+  },
+  {
+    "id": "187",
+    "path": "plates/187.svg",
+    "sha256": "99d9ae4cb009f4aa1346f053e44fe920d31e1fb1e0f49d649a78f9c8997d2d96",
+    "title": {
+      "de": "Mohnblumen am Denkmal",
+      "en": "Poppies at a memorial",
+      "fr": "Des coquelicots au mémorial"
+    }
+  },
+  {
+    "id": "188",
+    "path": "plates/188.svg",
+    "sha256": "ad90d484d78b37e5579d19c5c956ca0299d14a8e2fe661e9a1729c567c158851",
+    "title": {
+      "de": "Mit dem Koffer durch Paris",
+      "en": "Exploring Paris with a suitcase",
+      "fr": "À Paris avec une valise"
+    }
+  },
+  {
+    "id": "189",
+    "path": "plates/189.svg",
+    "sha256": "2337ba28615c854e7e57987a8a773c8aa53f171f6837f6270dab27653dca2169",
+    "title": {
+      "de": "Hinter der lächelnden Maske",
+      "en": "Behind the smiling mask",
+      "fr": "Derrière le masque souriant"
+    }
+  },
+  {
+    "id": "190",
+    "path": "plates/190.svg",
+    "sha256": "29e9af8769e87b6d66b7c68c53914b1a953f279f007ea3f2f001a798700c525f",
+    "title": {
+      "de": "Filmklappe mit Ahornblatt",
+      "en": "A clapperboard with a maple leaf",
+      "fr": "Un clap avec une feuille d’érable"
+    }
+  },
+  {
+    "id": "191",
+    "path": "plates/191.svg",
+    "sha256": "eca34cac03167ba5056f70c7e6d7d3517209f5e563c025e9f852497eaa80cc98",
+    "title": {
+      "de": "Schulmaterial weitergeben",
+      "en": "Sharing school supplies",
+      "fr": "Partager des fournitures scolaires"
+    }
+  },
+  {
+    "id": "192",
+    "path": "plates/192.svg",
+    "sha256": "e9f244c1c3c8819d427d5804685e0cbbb8b73429228d77b68303f8ee11897b84",
+    "title": {
+      "de": "Einander zuwinken",
+      "en": "Waving to each other",
+      "fr": "Se saluer de la main"
+    }
+  },
+  {
+    "id": "193",
+    "path": "plates/193.svg",
+    "sha256": "8aa3a5101e00087f0ef704136990e8ebc85b146ec9b9ecbf4e9dfd1c5643b359",
+    "title": {
+      "de": "Lesepause neben dem Schulranzen",
+      "en": "A reading break beside a schoolbag",
+      "fr": "Une pause lecture près du cartable"
+    }
+  },
+  {
+    "id": "194",
+    "path": "plates/194.svg",
+    "sha256": "8ea8e7220d107824a7350238eae0a7961e5f3039f587af4cc4ec7351f1f5e7d0",
+    "title": {
+      "de": "Einen Mitschüler trösten",
+      "en": "Comforting a classmate",
+      "fr": "Réconforter un camarade"
+    }
+  },
+  {
+    "id": "195",
+    "path": "plates/195.svg",
+    "sha256": "e88af317d1ffe48dbc66f7b82eeedbc27b400cca343b850f0725ad13cbfdda30",
+    "title": {
+      "de": "Ein Kuss zur Begrüßung",
+      "en": "A kiss to say hello",
+      "fr": "Se faire la bise"
+    }
+  },
+  {
+    "id": "196",
+    "path": "plates/196.svg",
+    "sha256": "af49a306f07fc5bef97740368fc3b730a128f3c09fabfd9eef8f09fd21425aa8",
+    "title": {
+      "de": "Ein Schloss auf dem Bildschirm",
+      "en": "A padlock on a screen",
+      "fr": "Un cadenas à l’écran"
+    }
+  },
+  {
+    "id": "197",
+    "path": "plates/197.svg",
+    "sha256": "643e66f5b5ed9457485e0a4079b619d6f2a852ccc4282ad07560e2ebcf67727d",
+    "title": {
+      "de": "Gespräch unter Kollegen",
+      "en": "A conversation between colleagues",
+      "fr": "Un échange entre collègues"
+    }
+  },
+  {
+    "id": "198",
+    "path": "plates/198.svg",
+    "sha256": "d8d47266b1b0d750a9a8003d41309b0536bd0bc854915597cf0c4c303589f445",
+    "title": {
+      "de": "Am Scheideweg",
+      "en": "At a crossroads",
+      "fr": "À la croisée des chemins"
+    }
+  },
+  {
+    "id": "199",
+    "path": "plates/199.svg",
+    "sha256": "e1f671bee40744703d38ee8e20cd50a23e6727246b15795bc5b041078bf3450f",
+    "title": {
+      "de": "Hinter der Zeitung",
+      "en": "Behind a newspaper",
+      "fr": "Derrière le journal"
+    }
+  },
+  {
+    "id": "200",
+    "path": "plates/200.svg",
+    "sha256": "ea06e7644c360d425b90ef105e38244ae42b4ca8a514d1e88c89844a5793b9b1",
+    "title": {
+      "de": "Eine Wählerin an der Urne",
+      "en": "A voter at the ballot box",
+      "fr": "Une électrice devant l’urne"
+    }
+  },
+  {
+    "id": "201",
+    "path": "plates/201.svg",
+    "sha256": "11bfac00fcab33019e761b700912c5e86ab64cf18bb42f78670769787e5b4925",
+    "title": {
+      "de": "Ein Gespräch um die Welt",
+      "en": "A conversation around the world",
+      "fr": "Une conversation autour du monde"
+    }
+  },
+  {
+    "id": "202",
+    "path": "plates/202.svg",
+    "sha256": "d98faf24e3131ec89a9401fab077831877cf8db3acb50e5b6ffa44047c9d35b7",
+    "title": {
+      "de": "Zwischen zwei Personen vermitteln",
+      "en": "Interpreting between two speakers",
+      "fr": "Servir d’interprète entre deux personnes"
+    }
+  },
+  {
+    "id": "203",
+    "path": "plates/203.svg",
+    "sha256": "c3baf40376024f9549581366177a6206a3deaadaf03d435d4d1e65cfffeed227",
+    "title": {
+      "de": "Ein Selfie machen",
+      "en": "Taking a selfie",
+      "fr": "Prendre un selfie"
+    }
+  },
+  {
+    "id": "204",
+    "path": "plates/204.svg",
+    "sha256": "f134530b31014fc469dc80ec053ae4ab2423cda140633f97f48f28e59041cd88",
+    "title": {
+      "de": "In einen Jugendroman vertieft",
+      "en": "Lost in a young adult novel",
+      "fr": "Plongée dans un roman jeunesse"
+    }
+  },
+  {
+    "id": "205",
+    "path": "plates/205.svg",
+    "sha256": "47e269dce3a81e2db7b49f9767a1cbc8799dab65b20f1a7a5273e2773d871c9a",
+    "title": {
+      "de": "Mit dem Rucksack in den Zug",
+      "en": "Boarding a train with a backpack",
+      "fr": "Monter dans le train avec un sac à dos"
+    }
+  },
+  {
+    "id": "206",
+    "path": "plates/206.svg",
+    "sha256": "4b4cab12919082f63d11a0b6f09c9d20c026ea4d4f439f7a0e75b5bf823bd8b6",
+    "title": {
+      "de": "Das Abschlusszeugnis hochhalten",
+      "en": "Holding up a diploma",
+      "fr": "Brandir son diplôme"
+    }
+  },
+  {
+    "id": "207",
+    "path": "plates/207.svg",
+    "sha256": "9cadd2295b68bb5d53ca2a69af57a8f6b2e50f6454c03a327e203d1d2354bfb9",
+    "title": {
+      "de": "Tagebuch schreiben",
+      "en": "Writing in a diary",
+      "fr": "Écrire dans son journal"
+    }
+  },
+  {
+    "id": "208",
+    "path": "plates/208.svg",
+    "sha256": "7518df79bb2eaf54658be0c92e7603413ca7e40239260cada0577f9c3c6183b4",
+    "title": {
+      "de": "Eine gesprengte Kette über einem Buch",
+      "en": "A broken chain above a book",
+      "fr": "Une chaîne brisée au-dessus d’un livre"
+    }
+  },
+  {
+    "id": "209",
+    "path": "plates/209.svg",
+    "sha256": "1f92f97ad47bc75a44c4c77447b15b815ce605f395e866145fa9d53b93803adc",
+    "title": {
+      "de": "Eine Zeitung kritisch lesen",
+      "en": "Reading a newspaper critically",
+      "fr": "Lire le journal avec un regard critique"
+    }
+  },
+  {
+    "id": "210",
+    "path": "plates/210.svg",
+    "sha256": "4dcd710d7dbd1fad320cc9c7e215e4494aa62376179d4e814b8f0f6ade0b66b6",
+    "title": {
+      "de": "Regie beim Kurzfilm",
+      "en": "Directing a short film",
+      "fr": "Sur le tournage d’un court-métrage"
+    }
+  },
+  {
+    "id": "211",
+    "path": "plates/211.svg",
+    "sha256": "b94a06fbb47000cc0ad0b7d769669a0ac311b2c8c3ddc2c8eaee1df67c44febc",
+    "title": {
+      "de": "Ein Argument aufbauen",
+      "en": "Building an argument",
+      "fr": "Construire un argument"
+    }
+  },
+  {
+    "id": "212",
+    "path": "plates/212.svg",
+    "sha256": "ab31de243868a3578368def8b08b2f535d2c43bc632da840e5eb8956d5430d58",
+    "title": {
+      "de": "Eine Seite umblättern",
+      "en": "Turning a page",
+      "fr": "Tourner une page"
+    }
+  },
+  {
+    "id": "213",
+    "path": "plates/213.svg",
+    "sha256": "34fdd009df5d834eacf86a054eb2f25bbeb4c24cd3ca528d2967c3a9cab99ef3",
+    "title": {
+      "de": "Die Autorin mit der Schreibfeder",
+      "en": "An author with a quill",
+      "fr": "Une autrice et sa plume"
+    }
+  },
+  {
+    "id": "214",
+    "path": "plates/214.svg",
+    "sha256": "553c279c5a7455fb8ffa107042efcb3139c26fe24b6b34447a8c9c9c26e68343",
+    "title": {
+      "de": "Eine Zeitzeugin zeigt ein Foto",
+      "en": "A witness shares an old photograph",
+      "fr": "Une témoin montre une photographie"
+    }
+  },
+  {
+    "id": "215",
+    "path": "plates/215.svg",
+    "sha256": "98bb2a141eb77f5df1d5272d4d59bf55d1d5876b13788edad532b35783b24ea6",
+    "title": {
+      "de": "Windräder auf dem Hügel",
+      "en": "Wind turbines on a hill",
+      "fr": "Des éoliennes sur la colline"
+    }
+  },
+  {
+    "id": "216",
+    "path": "plates/216.svg",
+    "sha256": "8f1941d6dad9457621582c4871c9f6be51617b41d9cf599d96aca8ccd4d473c7",
+    "title": {
+      "de": "Die Schulordner sortieren",
+      "en": "Sorting school folders",
+      "fr": "Ranger ses classeurs"
+    }
+  },
+  {
+    "id": "217",
+    "path": "plates/217.svg",
+    "sha256": "377b41675834bce635a1ad8c2a67b0fb3116154a805a079c7635493a0ad7fb81",
+    "title": {
+      "de": "Allein am Meer",
+      "en": "Alone by the sea",
+      "fr": "Seul au bord de la mer"
+    }
+  },
+  {
+    "id": "218",
+    "path": "plates/218.svg",
+    "sha256": "60bd38da0c3d0e4ba78eaef23beae22c07e34be90b9b2e28318de69e2e3baa1a",
+    "title": {
+      "de": "Eine Textstelle unterstreichen",
+      "en": "Underlining a passage",
+      "fr": "Souligner un passage"
+    }
+  },
+  {
+    "id": "219",
+    "path": "plates/219.svg",
+    "sha256": "9907bfe2ef91e5b6df52b45fcdc63c009164334b232bf74c9807717048ed8d71",
+    "title": {
+      "de": "Lektüre unter einer Palme",
+      "en": "Reading under a palm tree",
+      "fr": "Lire sous un palmier"
+    }
+  },
+  {
+    "id": "220",
+    "path": "plates/220.svg",
+    "sha256": "c4deb622762969ef651fa2bdc24c48d3f7593b5834b3d088cb8876514c7801b6",
+    "title": {
+      "de": "Eine Zeitung hochhalten",
+      "en": "Holding a newspaper aloft",
+      "fr": "Brandir un journal"
+    }
+  },
+  {
+    "id": "221",
+    "path": "plates/221.svg",
+    "sha256": "32c84cc530346c042753b100629f7afb8b0d4225098179536a27f702fd8f4846",
+    "title": {
+      "de": "Zwei Texte austauschen",
+      "en": "Exchanging two texts",
+      "fr": "Échanger deux textes"
+    }
+  },
+  {
+    "id": "222",
+    "path": "plates/222.svg",
+    "sha256": "c7731d6890d249c1b92b96c2291d54da6eaac6598be1f04dba45fa2f3aabced0",
+    "title": {
+      "de": "Am Radiomikrofon",
+      "en": "At the radio microphone",
+      "fr": "Au micro de la radio"
+    }
+  },
+  {
+    "id": "223",
+    "path": "plates/223.svg",
+    "sha256": "9306f6f15d7b813cf7e3062699a94e75fcf7648cffd396ceb643bdf3c762f45a",
+    "title": {
+      "de": "Drei Menschen lesen zusammen",
+      "en": "Three people reading together",
+      "fr": "Trois personnes lisent ensemble"
+    }
+  },
+  {
+    "id": "224",
+    "path": "plates/224.svg",
+    "sha256": "ac850bc40350d3edef599b5ca3385c1fdd1a1314104087aa73fdd3937780756c",
+    "title": {
+      "de": "Ein nächtlicher Spaziergang",
+      "en": "A walk at night",
+      "fr": "Une promenade nocturne"
+    }
+  },
+  {
+    "id": "225",
+    "path": "plates/225.svg",
+    "sha256": "14cb7d7dffa5ce60e0c0f18a11e096ec0efb6bc79ebd6cf02f4b4e7b66b9d202",
+    "title": {
+      "de": "Vor Publikum argumentieren",
+      "en": "Making a case in public",
+      "fr": "Argumenter en public"
+    }
+  },
+  {
+    "id": "226",
+    "path": "plates/226.svg",
+    "sha256": "8c2afafdf02c547a0b37bd33744dc608c6ac429beed628cc0401c991cb706f68",
+    "title": {
+      "de": "Schreiben unter Zeitdruck",
+      "en": "Writing against the clock",
+      "fr": "Écrire en temps limité"
+    }
+  },
+  {
+    "id": "227",
+    "path": "plates/227.svg",
+    "sha256": "8b4a11f7a4062acc32042ca1a0ecc93a897145715c0e94d9db087a17b0112a79",
+    "title": {
+      "de": "Die Checkliste durchgehen",
+      "en": "Reviewing a checklist",
+      "fr": "Passer en revue une liste"
+    }
+  },
+  {
+    "id": "228",
+    "path": "plates/228.svg",
+    "sha256": "5d27fafc3a7524e6676e58285f7a74b28da53bd5e363e062c0759a7a2e399eef",
+    "title": {
+      "de": "Drei Bücher im Vergleich",
+      "en": "Comparing three books",
+      "fr": "Comparer trois livres"
+    }
+  },
+  {
+    "id": "229",
+    "path": "plates/229.svg",
+    "sha256": "4f3d81c103f8b7330ab9d94a039dec0c643181254fef55aa5d045e31d37612ec",
+    "title": {
+      "de": "Zusammen an einem Tisch",
+      "en": "Around the same table",
+      "fr": "Autour de la même table"
+    }
+  },
+  {
+    "id": "230",
+    "path": "plates/230.svg",
+    "sha256": "0b2d2506675dfae73a557365cb3bb29d1c1c0f5fef24df86a3ecd923c9551d3d",
+    "title": {
+      "de": "Die Teile eines Essays ordnen",
+      "en": "Organising the parts of an essay",
+      "fr": "Organiser les parties d’un essai"
+    }
+  },
+  {
+    "id": "231",
+    "path": "plates/231.svg",
+    "sha256": "4140b5d3c261621cb7673b277e6344af81857e90319d58b63b72c627a8010915",
+    "title": {
+      "de": "Eine Zeitung unter der Lupe",
+      "en": "A newspaper under a magnifier",
+      "fr": "Un journal à la loupe"
+    }
+  },
+  {
+    "id": "232",
+    "path": "plates/232.svg",
+    "sha256": "32cf10c40132999ebd74c79d42ea54f60b16ee5a8dfe5801828f84858ba2a083",
+    "title": {
+      "de": "Die richtige Stelle markieren",
+      "en": "Marking a passage",
+      "fr": "Marquer un passage"
+    }
+  },
+  {
+    "id": "233",
+    "path": "plates/233.svg",
+    "sha256": "7eb0e37c1d179e23bf98608a1e7cbb60f26720a3b81d62559807b7705305b3f1",
+    "title": {
+      "de": "Zwei Stimmen beim Dolmetschen",
+      "en": "Two interpreters at work",
+      "fr": "Deux interprètes au travail"
+    }
+  },
+  {
+    "id": "234",
+    "path": "plates/234.svg",
+    "sha256": "fa9e873e9d11ea79a1c9e75f3d0d8615b0d5e96a96889c8ea3f92cbe2033bc6f",
+    "title": {
+      "de": "Vor dem Spiegel üben",
+      "en": "Rehearsing in a mirror",
+      "fr": "Répéter devant le miroir"
+    }
+  },
+  {
+    "id": "235",
+    "path": "plates/235.svg",
+    "sha256": "7ecbf0c80a56560f0ee33f1795855f8965d9eded05f16903f7a1ea28fa482221",
+    "title": {
+      "de": "Über ein Landschaftsbild sprechen",
+      "en": "Discussing a landscape picture",
+      "fr": "Discuter d’une image de paysage"
+    }
+  },
+  {
+    "id": "236",
+    "path": "plates/236.svg",
+    "sha256": "d69267bb5b1f7b5b5f37c274e81f660fea82a667edb7e74241ad8f5dcadae216",
+    "title": {
+      "de": "Mit der Mappe zum Vortrag",
+      "en": "Carrying a portfolio to a talk",
+      "fr": "Un dossier sous le bras"
+    }
+  },
+  {
+    "id": "237",
+    "path": "plates/237.svg",
+    "sha256": "877b99ec937434999e69fec5da852159e45e45c5a35654abc2a10a6e8dc89739",
+    "title": {
+      "de": "Spuren auf dem Lernweg",
+      "en": "Footprints on the learning journey",
+      "fr": "Des traces sur le chemin parcouru"
+    }
+  },
+  {
+    "id": "238",
+    "path": "plates/238.svg",
+    "sha256": "7384010ca868a3a12cb055e4db66e5bfcbeba02b078d7f7f674b65de9a2d4cb5",
+    "title": {
+      "de": "Probeprüfung im Klassenraum",
+      "en": "A classroom mock exam",
+      "fr": "Une épreuve blanche en classe"
+    }
+  },
+  {
+    "id": "239",
+    "path": "plates/239.svg",
+    "sha256": "b02265318161dc73c58fa14eb05817b85f72c6af99548e52be9c512c32cf53b7",
+    "title": {
+      "de": "Den Gipfel im Blick",
+      "en": "The summit in sight",
+      "fr": "Le sommet en vue"
+    }
+  },
+  {
+    "id": "240",
+    "path": "plates/240.svg",
+    "sha256": "48203ddbee29c0d28c0fc07a2120d856b271ae2532c1b70d216045d081d2aa37",
+    "title": {
+      "de": "Daumen hoch oder runter",
+      "en": "Thumbs up or down",
+      "fr": "Pouce levé ou baissé"
+    }
+  },
+  {
+    "id": "241",
+    "path": "plates/241.svg",
+    "sha256": "d6bbcda407de198b635e4f8b24d176baf4157dfa59ffe49e1db895ce1aeead4d",
+    "title": {
+      "de": "Ein Foto vom Eiffelturm",
+      "en": "A photo of the Eiffel Tower",
+      "fr": "Une photo de la tour Eiffel"
+    }
+  },
+  {
+    "id": "242",
+    "path": "plates/242.svg",
+    "sha256": "da8e7351a36abcaac0b97a22e74a63b166cb98863b273fc01d10f21e5999f3f8",
+    "title": {
+      "de": "Für das Klassenfoto posieren",
+      "en": "Posing for a class photo",
+      "fr": "Poser pour la photo de classe"
+    }
+  },
+  {
+    "id": "243",
+    "path": "plates/243.svg",
+    "sha256": "b2f6f3a6ef45ead017ccecd7fae8da51c4ba1228d220875c7572b35a8e6715bb",
+    "title": {
+      "de": "Vom Wandern am Wochenende erzählen",
+      "en": "Telling a friend about a weekend hike",
+      "fr": "Raconter une randonnée du week-end"
+    }
+  },
+  {
+    "id": "244",
+    "path": "plates/244.svg",
+    "sha256": "048610b562e1f7a6e485a9e24536574cfd20d238da78926c90cf068e7f1ef899",
+    "title": {
+      "de": "Ein Musikvideo ansehen",
+      "en": "Watching a music video",
+      "fr": "Regarder un clip"
+    }
+  },
+  {
+    "id": "245",
+    "path": "plates/245.svg",
+    "sha256": "0a966721eeb7a6377067284a1a69298c07b89b82a36890db5a91a7ae1f05944b",
+    "title": {
+      "de": "Ein Jahr in Bildern",
+      "en": "A year in pictures",
+      "fr": "Une année en images"
+    }
+  },
+  {
+    "id": "246",
+    "path": "plates/246.svg",
+    "sha256": "eb15efcf291dd7cf44eac8a544a2874742b8d66ac3b5061b56ccbb34ed2a6fcd",
+    "title": {
+      "de": "Mit dem Fernrohr zu den Sternen",
+      "en": "Looking at stars through a telescope",
+      "fr": "Observer les étoiles au télescope"
+    }
+  },
+  {
+    "id": "247",
+    "path": "plates/247.svg",
+    "sha256": "5723a5b9978797d8ff7623e079d19dabe194adfa5209358ff576b5fe2d0e9c84",
+    "title": {
+      "de": "Nach dem Spiel abklatschen",
+      "en": "A high five after the game",
+      "fr": "Se taper dans la main après le match"
+    }
+  },
+  {
+    "id": "248",
+    "path": "plates/248.svg",
+    "sha256": "9308e0f855ee8c7bdd31afbb0ac3cab28a1d49385d4f0815b1ed4f41de4f4c21",
+    "title": {
+      "de": "Eine Tür in Tunesien",
+      "en": "A doorway in Tunisia",
+      "fr": "Une porte en Tunisie"
+    }
+  },
+  {
+    "id": "249",
+    "path": "plates/249.svg",
+    "sha256": "8556590c14f6a63d1b06d5a086df0b86c7fa53f9ff57cb7cdebf416dff4d31ba",
+    "title": {
+      "de": "Vom Abschluss in den Beruf",
+      "en": "From graduation to work",
+      "fr": "Du diplôme au premier emploi"
+    }
+  },
+  {
+    "id": "250",
+    "path": "plates/250.svg",
+    "sha256": "3cac23a1d3f14f28921f52e8b958a2af4e871dae16f26287b688b5fabb316d65",
+    "title": {
+      "de": "Eine Geschichte weitergeben",
+      "en": "Passing on a story",
+      "fr": "Transmettre une histoire"
+    }
+  },
+  {
+    "id": "251",
+    "path": "plates/251.svg",
+    "sha256": "b951d87f3a99f459f08972aeee628bb3720b7f100c1566f6fd678eafc34eef26",
+    "title": {
+      "de": "Ein Stoffbeutel für den Einkauf",
+      "en": "Shopping with a reusable bag",
+      "fr": "Faire ses courses avec un sac réutilisable"
+    }
+  },
+  {
+    "id": "252",
+    "path": "plates/252.svg",
+    "sha256": "dba98f3876885c44793a1663187f8e964d058a48a273f3660ff004be42f87d34",
+    "title": {
+      "de": "Zwei Jugendliche pflanzen einen Baum",
+      "en": "Two young volunteers plant a tree",
+      "fr": "Deux jeunes bénévoles plantent un arbre"
+    }
+  },
+  {
+    "id": "253",
+    "path": "plates/253.svg",
+    "sha256": "d0f5af569320527ba997852f70f8a6adff969b0cb9c4d30e3b25efaa90017aa4",
+    "title": {
+      "de": "Mit dem Rucksack am Bahnsteig",
+      "en": "A traveller waits on the platform",
+      "fr": "Un voyageur attend sur le quai"
+    }
+  },
+  {
+    "id": "254",
+    "path": "plates/254.svg",
+    "sha256": "a9975ca805d7cad1b33d0f114d06c02e617573afa3e281267c2b17e703c01d60",
+    "title": {
+      "de": "Die Praktikantin bespricht ihren Bericht",
+      "en": "An intern discusses her report with a mentor",
+      "fr": "Une stagiaire présente son rapport à son tuteur"
+    }
+  }
+]

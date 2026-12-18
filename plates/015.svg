@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Straße mit Häusern</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 72 C-20 50 -23 91 3 80 M97 81 C123 94 122 65 148 82"/></g><g stroke-width="0.93"><path d="M3 80L3 38L29 39L29 74L9 74L9 56L20 56L20 74M34 69L33 23L54 13L55 60M58 67L58 33L78 35L79 73M65 27L65 22L72 22L72 34M81 81L81 48L97 48L97 81M7 81C63 80 37 62 57 61M41 88C72 79 57 68 60 64"/></g><g stroke-width="0.68"><path d="M10 44L10 50L17 50L17 44ZM40 29L40 52M48 28L48 51M63 41L73 41L73 48L63 48ZM63 54L73 54L73 60L63 60ZM87 53L87 70"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

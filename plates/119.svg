@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Preise im Supermarkt</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 74 C-20 57 -21 94 5 83 M96 82 C122 95 122 61 148 73"/></g><g stroke-width="0.93"><path d="M5 83L96 82M10 19L21 20L33 63L80 63L91 34L25 34M34 63Q18 72 35 72L84 72 M37 34L37 20Q49 12 54 23L54 34M63 34L62 24L73 9L86 19L73 34"/><ellipse cx="39" cy="77" rx="5" ry="5"/><ellipse cx="75" cy="77" rx="5" ry="5"/><ellipse cx="74" cy="16" rx="2" ry="2"/></g><g stroke-width="0.68"><path d="M41 39L45 58M55 38L56 58M70 39L67 58M30 48L85 48"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

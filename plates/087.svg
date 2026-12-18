@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Ein Experiment abwägen</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 72 C-20 53 -22 94 4 83 M96 84 C122 97 122 60 148 74"/></g><g stroke-width="0.93"><path d="M4 83L96 84M39 82L48 73L48 20L53 20L53 73L62 83M11 25Q49 15 89 24M21 25L4 62Q18 81 38 62ZM4 62L38 62M79 24L62 62Q80 82 96 62ZM62 62L96 62M18 41L24 41L24 49L29 59L13 59L18 49ZM79 59C63 50 75 40 79 49C86 40 96 51 79 59ZM18 53L25 53"/></g><g stroke-width="0.68"><ellipse cx="50" cy="15" rx="4" ry="4"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

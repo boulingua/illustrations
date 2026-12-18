@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Londoner Doppeldecker</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 85 C-20 66 -20 88 6 77 M95 78 C121 91 122 68 148 82"/></g><g stroke-width="0.93"><path d="M6 77L6 42Q6 36 17 36L64 36Q72 36 72 46L72 77L65 77M47 77L31 77M15 77L6 77 M7 54L71 54M11 41L65 41L67 50L11 50ZM23 41L23 50M38 41L38 50M52 41L52 50M11 59L43 59L43 67L11 67ZM26 59L26 67M48 58L70 58M77 78L77 28L74 27L85 11L85 6L85 11L96 27L93 28L95 78M77 28L93 28M77 46L94 46"/><ellipse cx="23" cy="77" rx="8" ry="8"/><ellipse cx="56" cy="77" rx="8" ry="8"/><ellipse cx="85" cy="37" rx="6" ry="6"/></g><g stroke-width="0.68"><path d="M85 33L85 37L89 38M82 51L82 74M89 51L89 74"/><ellipse cx="23" cy="77" rx="3" ry="3"/><ellipse cx="56" cy="77" rx="3" ry="3"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

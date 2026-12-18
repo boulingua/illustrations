@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Unterwegs mit Gepäck</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 73 C-20 50 -21 95 5 84 M97 84 C123 97 122 57 148 75"/></g><g stroke-width="0.93"><path d="M5 84L97 84M9 33Q9 17 20 17L83 17Q91 18 91 33L91 58L62 58M34 58L8 58L9 33M16 29L16 45L38 45L38 29ZM46 29L46 45L67 45L67 29ZM76 26L84 26L84 57L76 57ZM13 63L34 63M62 63L87 63M34 78L34 53L62 53L62 78ZM41 53L41 48L55 48L55 53M40 56L40 75M56 56L56 75"/><ellipse cx="40" cy="81" rx="3" ry="3"/><ellipse cx="56" cy="81" rx="3" ry="3"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Schatzkarte des Kapitäns</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 85 C-20 63 -18 90 8 79 M93 76 C119 89 122 54 148 71"/></g><g stroke-width="0.93"><path d="M8 79L13 23L36 15L62 23L88 14L93 76L65 84L35 75ZM36 15L35 75M62 23L65 84M17 46C34 28 35 52 46 46C49 43 47 33 55 40C66 58 57 64 34 59Q20 67 17 46M72 54L83 68M83 54L72 68"/><ellipse cx="75" cy="32" rx="10" ry="10"/></g><g stroke-width="0.68"><path d="M75 19L75 45M62 32L88 32M22 51L25 50M30 48L33 48M39 50L43 52M48 53L51 56M57 58L60 59M67 60L71 60"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

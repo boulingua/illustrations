@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Rede mit Stichwortkarten</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 82 C-20 63 -19 95 7 84 M95 85 C121 98 122 56 148 70"/></g><g stroke-width="0.93"><path d="M7 84Q14 79 17 85M60 47L58 36L81 27L86 49L71 54M67 39L88 36L90 55L71 58M64 82Q83 90 95 85"/><g transform="translate(20 9) scale(1.14 1.14)"><g stroke-width="0.8287178233530547"><path d="M8 32Q12 29 8 23C-4 14 5 1 14 3Q23 3 26 11C19 11 13 6 14 16C9 10 8 21 13 20M25 11Q23 15 28 18L25 20Q25 27 20 26Q15 24 17 32Q11 38 8 32M6 9C-8-4 -9 14 1 10C-7 12-6 28-14 27Q-7 36 2 17"/></g><g stroke-width="0.8287178233530547"><path d="M8 32C-3 36 4 57-3 67M17 32Q24 34 26 58M12 41L18 51L34 40L38 47Q11 73 7 54L4 43M35 41Q34 34 37 33L39 37C46 28 52 38 38 47"/></g></g></g><g stroke-width="0.68"><path d="M54 25L67 18M56 29L62 29"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

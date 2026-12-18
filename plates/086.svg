@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Die Welt im Gespräch</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 84 C-20 63 -22 95 4 84 M92 81 C118 94 122 65 148 81"/></g><g stroke-width="0.93"><path d="M4 84Q18 84 30 75M70 73Q83 83 92 81M41 20L59 20M52 15L59 20L52 26"/><g transform="translate(24 31) scale(1.05 1.05)"><g stroke-width="0.8909151934950377"><path d="M1 25Q26 31 49 25M7 10Q22 17 43 10M6 39Q27 34 44 39M25 1C6 16 13 41 25 49C45 30 35 11 25 1Q22 25 25 49"/><ellipse cx="25" cy="25" rx="24" ry="24"/></g></g><g transform="translate(1 11) scale(0.93 0.93)"><g stroke-width="0.9913293258664865"><path d="M7 17C-6 7 8-2 23 2C43-1 45 17 21 20Q15 20 9 26L12 19Q8 18 7 17"/></g></g><g transform="translate(99 10) scale(-0.93 0.93)"><g stroke-width="0.9913293258664865"><path d="M7 17C-6 7 8-2 23 2C43-1 45 17 21 20Q15 20 9 26L12 19Q8 18 7 17"/></g></g></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Gleiches Gewicht</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 83 C-20 60 -19 86 7 75 M93 75 C119 88 122 58 148 76"/></g><g stroke-width="0.93"><path d="M7 75Q24 82 48 75L49 24M52 24L53 75Q75 84 93 75M19 27Q51 17 82 27M19 27L6 55Q19 75 32 55L19 27M6 55L32 55M82 27L69 55Q82 75 95 55L82 27M69 55L95 55M48 75L35 84L65 84L53 75"/><ellipse cx="50" cy="18" rx="5" ry="5"/></g><g stroke-width="0.68"><path d="M14 48L14 40L24 40L24 48ZM76 48L77 40L87 40L86 48Z"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>

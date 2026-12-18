@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="name credit">
+<title id="name">Sachtext mit Schaubild</title>
+<metadata><license xmlns="http://creativecommons.org/ns#">https://creativecommons.org/licenses/by-sa/4.0/</license></metadata>
+<rect width="1200" height="700" fill="#fff"/>
+<svg x="0" y="0" width="1200" height="600" viewBox="0 0 200 100"><rect width="100%" height="100%" fill="#fff"/><g transform="translate(50 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="0.65"><path d="M-48 73 C-20 51 -21 93 5 82 M94 83 C120 96 122 64 148 81"/></g><g stroke-width="0.93"><path d="M5 82L13 82L15 17L78 17L79 82L94 83M23 42L23 31L29 31L29 42L33 42L33 24L39 24L39 42L43 42L43 34L50 34L50 42ZM58 23L70 23M58 31L70 31M58 38L68 38M22 52L67 52M21 58L63 58M21 65L69 65M21 72L45 72M83 24L90 24L90 66L86 74L83 66ZM83 66L90 66"/></g><g stroke-width="0.68"><path d="M16 82L79 82M86 26L86 65"/></g></g></svg>
+<path d="M40 601H1160" stroke="#cfdae2" stroke-width="2"/>
+<text id="credit" x="600" y="666" text-anchor="middle" fill="#334d60" font-family="Arial, sans-serif" font-size="49">S. Le Boulanger · Boulingua · CC BY-SA 4.0</text>
+</svg>
